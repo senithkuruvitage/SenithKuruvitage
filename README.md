@@ -76,8 +76,7 @@
 <a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
 	<a href="#"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45"/></a>&emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Octave-Dark.svg" width="45" height="45"></a>&emsp;
-		<a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/>&emsp;
-</a>
+	<a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/></a>&emsp;
 </p>
 
  ### 🟢  IDEs
