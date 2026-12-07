@@ -125,23 +125,12 @@
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=senithkuruvitage&layout=normal&langs_count=8&card_width=500&theme=transparent&hide_border=true&title_color=2F80ED&text_color=FFFFFF&bg_color=00000000"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://ghstats.dev/api/card?username=senithkuruvitage&theme=tokyonight"
-    alt="GitHub Statistics"
-    width="48%"
-  />
-  <img
-    src="https://ghstats.dev/api/langs?username=senithkuruvitage&theme=tokyonight&layout=compact"
-    alt="Most Used Languages"
-    width="48%"
-  />
+  <a href="https://github.com/senithkuruvitage">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=2F80ED&text_color=FFFFFF&icon_color=2F80ED&bg_color=00000000"
+      alt="Senith's GitHub Statistics"
+    />
+  </a>
 </p>
 
 <h2 align="center"> Contribution Streak</h2>
