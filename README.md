@@ -59,7 +59,7 @@
 
 ## 🖥️ Technical Skills
 
-<h3>🔵 Programming Languages                      : &nbsp;
+<h3>🔵 Programming Languages                      : &emsp
   <a href="#"><img src="https://skillicons.dev/icons?i=c" alt="C" width="35" height="35"/></a>&emsp;
   <a href="#"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="35" height="35"/></a>&emsp;
 </h3>
