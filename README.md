@@ -59,14 +59,14 @@
 
 ## 🖥️ Technical Skills
 
-###  🔴  Programming languages
+###  🔵  Programming languages
 
 <p align="center">
   <a href="#"><img src="https://skillicons.dev/icons?i=c "alt="C" width="45" height="45"/></a>&emsp;
 	<a href="#"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="45" height="45"/></a>&emsp;
 </p>
 
-###  🔴  Web Technologies
+###  🔵  Web Technologies
 
 <p align="center">
 <a href="#"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="45" height="45"/></a>&emsp;
@@ -74,7 +74,7 @@
 <a href="#"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="45" height="45"/></a>&emsp;
 </p>
 
-### 🟡  Software Development Tools
+### 🔵  Software Development & Version Control
  
 <p align="center">
   &emsp;
@@ -83,9 +83,10 @@
 	<a href="#"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45"/></a>&emsp;
 </p>
 
-###  🔴  Development Environments
+###  🔵  IDEs & Code Editors
 
 <p align="center">
+	##  🔵  IDEs & Code Editors
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="vim" width="45" height="45"></a>&emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="45" height="45"></a>&emsp;
 <a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
@@ -101,7 +102,7 @@
   &emsp;
 </p>
 
-### 🟢  Database Technologies
+### 🔵  Database Technologies
  
 
 ### 🔵  Computer Graphics & 3D Modeling
@@ -110,14 +111,12 @@
 <a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/></a>&emsp;
 </p>
 
-### 🔵  Hardware & Circuit Design
+### 🔵  Embedded Systems & Hardware Design
 <p align="center">
   &emsp;
 <a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" alt="Arduino" width="45" height="45"></a>&emsp;
 	<a href="#"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="45" height="45"></a>&emsp;
 </p>
-
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Octave-Dark.svg" width="45" height="45"></a>&emsp;
 	
 <br>
 
