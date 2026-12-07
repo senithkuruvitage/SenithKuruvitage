@@ -126,6 +126,13 @@
 
 <p align="center">
   <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=senithkuruvitage&layout=normal&langs_count=8&card_width=500&theme=transparent&hide_border=true&title_color=2F80ED&text_color=FFFFFF&bg_color=00000000"
+    alt="Most Used Languages"
+  />
+</p>
+
+<p align="center">
+  <img
     src="https://ghstats.dev/api/card?username=senithkuruvitage&theme=tokyonight"
     alt="GitHub Statistics"
     width="48%"
