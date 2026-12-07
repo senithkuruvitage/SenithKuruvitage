@@ -83,10 +83,9 @@
 	<a href="#"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45"/></a>&emsp;
 </p>
 
-###  🔵  IDEs & Code Editors
+<h3 align="center"> IDEs & Code Editors</h3>
 
 <p align="center">
-	##  🔵  IDEs & Code Editors
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="vim" width="45" height="45"></a>&emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="45" height="45"></a>&emsp;
 <a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
