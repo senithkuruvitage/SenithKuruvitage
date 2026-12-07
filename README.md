@@ -59,62 +59,66 @@
 
 ## 🖥️ Technical Skills
 
-<h3>🔵 Programming Languages                      : &emsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=c" alt="C" width="35" height="35"/></a>&emsp;
-  <a href="#"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="35" height="35"/></a>&emsp;
-</h3>
-<hr width="30%" />
-
-###  🔵  Web Technologies
-
-<p align="center">
-<a href="#"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="45" height="45"/></a>&emsp;
-<a href="#"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="45" height="45"/></a>&emsp;
-<a href="#"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="45" height="45"/></a>&emsp;
-</p>
-
-### 🔵  Software Development & Version Control
- 
-<p align="center">
-  &emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" alt="Git" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Github-Dark.svg" alt="GitHub" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45"/></a>&emsp;
-</p>
-
-<h3 align="center"> IDEs & Code Editors</h3>
-
-<p align="center">
-	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="vim" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="45" height="45"></a>&emsp;
-<a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
-</p>
-
-### 🔵  Operating Systems
- 
-<p align="center">
-  &emsp;
-    <a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Windows-Dark.svg" alt="Windows" width="45" height="45"></a>
-  &emsp;
-    <a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" alt="Linux" width="45" height="45"></a>
-  &emsp;
-</p>
-
-### 🔵  Database Technologies
- 
-
-### 🔵  Computer Graphics & 3D Modeling
-<p align="center">
-  &emsp;
-<a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/></a>&emsp;
-</p>
-
-### 🔵  Embedded Systems & Hardware Design
-<p align="center">
-  &emsp;
-<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" alt="Arduino" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="45" height="45"></a>&emsp;
-</p>
+<table>
+  <tbody>
+    <tr>
+      <td><strong>🔵 Programming Languages</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=c" alt="C" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=python" alt="Python" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Web Technologies</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Software Development & Version Control</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=git" alt="Git" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 IDEs & Code Editors</strong></td>
+      <td>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Operating Systems</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Database Technologies</strong></td>
+      <td>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Computer Graphics & 3D Modeling</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="32" height="32"/>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>🔵 Embedded Systems & Hardware Design</strong></td>
+      <td>
+        <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="32" height="32"/>
+        <img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="32" height="32"/>
+      </td>
+    </tr>
+  </tbody>
+</table>
 	
 <br>
 
