@@ -76,6 +76,19 @@
         <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>
       </td>
     </tr>
+	  <tr>
+      <td><strong> Database Technologies</strong></td>
+      <td>
+      </td>
+    </tr>
+	  <tr>
+      <td><strong> IDEs & Code Editors</strong></td>
+      <td>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="32" height="32"/>&emsp;
+        <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="32" height="32"/>&emsp;
+        <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>
+      </td>
+    </tr>
     <tr>
       <td><strong> Software Development & Version Control</strong></td>
       <td>
@@ -85,23 +98,10 @@
       </td>
     </tr>
     <tr>
-      <td><strong> IDEs & Code Editors</strong></td>
-      <td>
-        <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="32" height="32"/>&emsp;
-        <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="32" height="32"/>&emsp;
-        <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>
-      </td>
-    </tr>
-    <tr>
       <td><strong> Operating Systems</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="32" height="32"/>&emsp;
         <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="32" height="32"/>&emsp;
-      </td>
-    </tr>
-    <tr>
-      <td><strong> Database Technologies</strong></td>
-      <td>
       </td>
     </tr>
     <tr>
