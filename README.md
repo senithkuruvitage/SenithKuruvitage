@@ -59,25 +59,25 @@
 
 ## 🖥️ Technical Skills
 
-<table>
+<table align="center">
   <tbody>
     <tr>
-      <td><strong>🔵 Programming Languages</strong></td>
+      <td><strong> Programming Languages</strong></td>
       <td>
-        <img src="https://skillicons.dev/icons?i=c" alt="C" width="32" height="32"/>
-        <img src="https://skillicons.dev/icons?i=python" alt="Python" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=c" alt="C" width="32" height="32"/>&emsp;
+        <img src="https://skillicons.dev/icons?i=python" alt="Python" width="32" height="32"/>&emsp;
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Web Technologies</strong></td>
+      <td><strong> Web Technologies</strong></td>
       <td>
-        <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>
-        <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>
+        <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>&emsp;
+        <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>&emsp;
         <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Software Development & Version Control</strong></td>
+      <td><strong> Software Development & Version Control</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=git" alt="Git" width="32" height="32"/>
         <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="32" height="32"/>
@@ -85,7 +85,7 @@
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 IDEs & Code Editors</strong></td>
+      <td><strong> IDEs & Code Editors</strong></td>
       <td>
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="32" height="32"/>
         <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="32" height="32"/>
@@ -93,25 +93,25 @@
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Operating Systems</strong></td>
+      <td><strong> Operating Systems</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=windows" alt="Windows" width="32" height="32"/>
         <img src="https://skillicons.dev/icons?i=linux" alt="Linux" width="32" height="32"/>
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Database Technologies</strong></td>
+      <td><strong> Database Technologies</strong></td>
       <td>
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Computer Graphics & 3D Modeling</strong></td>
+      <td><strong> Computer Graphics & 3D Modeling</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="32" height="32"/>
       </td>
     </tr>
     <tr>
-      <td><strong>🔵 Embedded Systems & Hardware Design</strong></td>
+      <td><strong> Embedded Systems & Hardware Design</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="32" height="32"/>
         <img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="32" height="32"/>
