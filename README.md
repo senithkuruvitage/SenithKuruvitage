@@ -122,16 +122,6 @@
 	
 <br>
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <a href="https://github.com/senithkuruvitage">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&title_color=2F80ED&text_color=FFFFFF&icon_color=2F80ED&bg_color=00000000"
-      alt="Senith's GitHub Statistics"
-    />
-  </a>
-</p>
 
 <h2 align="center"> Contribution Streak</h2>
 
