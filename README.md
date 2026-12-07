@@ -57,7 +57,7 @@
 	<a href="https://www.hackerrank.com/profile/senith_p_m_kuru1"><img src="https://cdn.simpleicons.org/hackerrank" alt="HackerRank" width="45" height="45"></a>&emsp;
 </p>
 
-## 🖥️ My Skills
+## 🖥️ Technical Skills
 
 ###  🔴  Programming languages
 
@@ -66,30 +66,32 @@
 	<a href="#"><img src="https://skillicons.dev/icons?i=python" alt="Python" width="45" height="45"/></a>&emsp;
 </p>
 
+###  🔴  Web Technologies
 
- ### 🟡  Software & Tools
+<p align="center">
+<a href="#"><img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="45" height="45"/></a>&emsp;
+<a href="#"><img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="45" height="45"/></a>&emsp;
+<a href="#"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="45" height="45"/></a>&emsp;
+</p>
+
+### 🟡  Software Development Tools
  
 <p align="center">
   &emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Git.svg" alt="Git" width="45" height="45"></a>&emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Github-Dark.svg" alt="GitHub" width="45" height="45"></a>&emsp;
-<a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
 	<a href="#"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="45" height="45"/></a>&emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Octave-Dark.svg" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/></a>&emsp;
 </p>
 
- ### 🟢  IDEs
- 
+###  🔴  Development Environments
+
 <p align="center">
-  &emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="vim" width="45" height="45"></a>&emsp;
 	<a href="#"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" alt="Arduino" width="45" height="45"></a>&emsp;
-	<a href="#"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="45" height="45"></a>&emsp;
+<a href="#"><img src="https://skillicons.dev/icons?i=androidstudio"alt="Android Studio"width="45" height="45"/></a>&emsp;
 </p>
 
- ### 🔵  Operating Systems
+### 🔵  Operating Systems
  
 <p align="center">
   &emsp;
@@ -97,9 +99,26 @@
   &emsp;
     <a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Linux-Dark.svg" alt="Linux" width="45" height="45"></a>
   &emsp;
-	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Ubuntu-Dark.svg" alt="Linux" width="45" height="45"></a>
-  &emsp;
 </p>
+
+### 🟢  Database Technologies
+ 
+
+### 🔵  Computer Graphics & 3D Modeling
+<p align="center">
+  &emsp;
+<a href="#"><img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="45" height="45"/></a>&emsp;
+</p>
+
+### 🔵  Hardware & Circuit Design
+<p align="center">
+  &emsp;
+<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Arduino.svg" alt="Arduino" width="45" height="45"></a>&emsp;
+	<a href="#"><img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="45" height="45"></a>&emsp;
+</p>
+
+	<a href="#"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Octave-Dark.svg" width="45" height="45"></a>&emsp;
+	
 <br>
 
 <h2 align="center">📊 GitHub Statistics</h2>
