@@ -107,7 +107,7 @@
     <tr>
       <td><strong> Graphics Design & 3D Modeling</strong></td>
       <td>
-		  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white"alt="Canva"/>&emsp;
+		  <img src="https://img.shields.io/badge/Canva-00C4CC?style=flat&logo = canva&logoColor=white" alt="Canva"/>&emsp;
         <img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="32" height="32"/>&emsp;
       </td>
     </tr>
