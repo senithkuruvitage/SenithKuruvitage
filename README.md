@@ -107,7 +107,7 @@
     <tr>
       <td><strong> Graphics Design & 3D Modeling</strong></td>
       <td>
-		  <img src="https://cdn.simpleicons.org/canva/00C4CC" alt="Canva" width="32" height="32"/>&emsp;
+		  <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/canva.svg"alt="Canva"width="32"height="32"/>&emsp;
         <img src="https://skillicons.dev/icons?i=blender" alt="Blender" width="32" height="32"/>&emsp;
       </td>
     </tr>
