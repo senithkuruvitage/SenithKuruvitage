@@ -69,17 +69,29 @@
       </td>
     </tr>
     <tr>
-      <td><strong> Web Technologies</strong></td>
-      <td>
-        <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>&emsp;
-        <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>&emsp;
-        <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>
-      </td>
-    </tr>
+  <td><strong>Web Technologies</strong></td>
+  <td>
+    <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=react" alt="React.js" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="32" height="32"/>
+  </td>
+</tr>
 	  <tr>
       <td><strong> Database Technologies</strong></td>
       <td>
+		  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="32" height="32"/>&emsp;
       </td>
+    </tr>
+	  <tr>
+      <td><strong> Backend Technologies</strong></td>
+      <td>
+	  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="32" height="32"/>&emsp;
+    <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="32" height="32"/>
+	      </td>
     </tr>
 	  <tr>
       <td><strong> IDEs & Code Editors</strong></td>
@@ -115,7 +127,8 @@
       <td><strong> Embedded Systems & Hardware Design</strong></td>
       <td>
         <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="32" height="32"/>&emsp;
-        <img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="32" height="32"/>
+        <img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="32" height="32"/>&emsp;
+		  <img src="https://skillicons.dev/icons?i=espressif" alt="ESP32" width="32" height="32"/>&emsp;
       </td>
     </tr>
   </tbody>
