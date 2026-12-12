@@ -74,7 +74,9 @@
     <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="32" height="32"/>&emsp;
-    <img src="https://skillicons.dev/icons?i=react" alt="React.js" width="32" height="32"/>&emsp;
+    </td>
+		<td>
+	  <img src="https://skillicons.dev/icons?i=react" alt="React.js" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=vite" alt="Vite" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=tailwind" alt="Tailwind CSS" width="32" height="32"/>
