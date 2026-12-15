@@ -86,17 +86,11 @@
   </td>
 </tr>
 	  <tr>
-      <td><strong> Database Technologies</strong></td>
+      <td><strong> Game Development</strong></td>
       <td>
-		  <img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" width="32" height="32"/>&emsp;
+		  <img src="https://skillicons.dev/icons?i=godot" alt="Godot" width="32" height="32"/>&emsp;
+		  <img src="https://skillicons.dev/icons?i=unity" alt="Unity" width="32" height="32"/>&emsp;
       </td>
-    </tr>
-	  <tr>
-      <td><strong> Backend Technologies</strong></td>
-      <td>
-	  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="32" height="32"/>&emsp;
-    <img src="https://skillicons.dev/icons?i=express" alt="Express.js" width="32" height="32"/>
-	      </td>
     </tr>
 	  <tr>
       <td><strong> IDEs & Code Editors</strong></td>
