@@ -69,7 +69,7 @@
       </td>
     </tr>
     <tr>
-  <td><strong>Web Technologies</strong></td>
+  <td><strong>Web Technologies - frontend</strong></td>
   <td>
     <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="32" height="32"/>&emsp;
     <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="32" height="32"/>&emsp;
@@ -93,7 +93,7 @@
       </td>
     </tr>
 	  <tr>
-      <td><strong> Mobile APP Development</strong></td>
+      <td><strong> Mobile APP Development </strong></td>
       <td>
 		  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter and Dart" height="32"/>&emsp;
 		  <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>&emsp;
