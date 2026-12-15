@@ -93,11 +93,17 @@
       </td>
     </tr>
 	  <tr>
+      <td><strong> Mobile APP Development</strong></td>
+      <td>
+		  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter and Dart" height="32"/>&emsp;
+		  <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>&emsp;
+      </td>
+	  </tr>
+	  <tr>
       <td><strong> IDEs & Code Editors</strong></td>
       <td>
         <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg" alt="Vim" width="32" height="32"/>&emsp;
         <img src="https://skillicons.dev/icons?i=vscode" alt="Visual Studio Code" width="32" height="32"/>&emsp;
-        <img src="https://skillicons.dev/icons?i=androidstudio" alt="Android Studio" width="32" height="32"/>
       </td>
     </tr>
     <tr>
@@ -127,7 +133,6 @@
       <td>
         <img src="https://skillicons.dev/icons?i=arduino" alt="Arduino" width="32" height="32"/>&emsp;
         <img src="https://cdn.buymeacoffee.com/uploads/profile_pictures/2023/10/6qnyGzNws5vuyLUe.png@300w_0e.webp" alt="Cirkit Designer" width="32" height="32"/>&emsp;
-		  <img src="https://skillicons.dev/icons?i=espressif" alt="ESP32" width="32" height="32"/>&emsp;
       </td>
     </tr>
   </tbody>
