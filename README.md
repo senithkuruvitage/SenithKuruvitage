@@ -151,17 +151,6 @@
   </tbody>
 </table>
 
-<br>
-
-<p align="center">
-  <a href="https://github.com/senithkuruvitage?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-DC143C?style=for-the-badge&logo=github&logoColor=white"
-         alt="Explore All Repositories"/>
-  </a>
-</p>
-
-<br>
-
 ## 🖥️ Technical Skills
 
 <table align="center">
