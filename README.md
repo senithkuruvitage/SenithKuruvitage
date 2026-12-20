@@ -10,14 +10,11 @@
 <!-- ✦═══════════════════════════════════════════════════════════════✦ -->
 
 <p align="center">
-	 <a href="senith.p.m.kuruvitage20@gmail.com" target="_blank">
+	 <a href="mailto:senith.p.m.kuruvitage20@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
   <a href="https://www.linkedin.com/in/senithpmk" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-FF1744?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 <!-- ✦═══════════════════════════════════════════════════════════════✦ -->
@@ -25,7 +22,7 @@
 <!-- ✦═══════════════════════════════════════════════════════════════✦ -->
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Welcome+to+my+GitHub!;Feel+free+to+explore+my+repositories"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Welcome+to+my+GitHub!;Feel+free+to+explore+my+repositories"></a>
 </p>
 
 <!-- ✦═════════════ 🌈 RAINBOW DIVIDER 🌈 ══════════════════════════✦ -->
@@ -49,13 +46,6 @@
 - 🤔 Interested in `problem solving` and `practical projects`.
 - 📍 Based in [Sri Lanka](https://en.wikipedia.org/wiki/Sri_Lanka).
 <br>
-
-## <picture> <img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/competitive_programming_profile.png?raw=true" width=40> </picture> My Competitive Programming Profiles
-
-<p align="center">
-	 <a href="https://leetcode.com/u/Senith_pmk/"><img src="https://cdn.simpleicons.org/leetcode" alt="LeetCode" width="45" height="45"></a>&emsp;
-	<a href="https://www.hackerrank.com/profile/senith_p_m_kuru1"><img src="https://cdn.simpleicons.org/hackerrank" alt="HackerRank" width="45" height="45"></a>&emsp;
-</p>
 
 ## 🖥️ Technical Skills
 
@@ -156,8 +146,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" width="100%" />
   </picture>
 </p>
