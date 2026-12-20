@@ -131,11 +131,11 @@
 <br>
 
 
-<h2 align="center"> Contribution Streak</h2>
+<h2 align="center">Contribution Streak</h2>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=senithkuruvitage&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=senithkuruvitage&background=0D1117&hide_border=true&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E"
     alt="GitHub Contribution Streak"
   />
 </p>
@@ -144,10 +144,3 @@
 <!--                    🐍 SNAKE ANIMATION                            -->
 <!-- ✦═══════════════════════════════════════════════════════════════✦ -->
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Snake animation" src="https://raw.githubusercontent.com/senithkuruvitage/senithkuruvitage/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
-</p>
