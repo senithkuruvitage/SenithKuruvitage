@@ -47,6 +47,121 @@
 - 📍 Based in [Sri Lanka](https://en.wikipedia.org/wiki/Sri_Lanka).
 <br>
 
+
+<!-- ✦═══════════════════════════════════════════════════════════════✦ -->
+<!--                    🚀 FEATURED PROJECTS                         -->
+<!-- ✦═══════════════════════════════════════════════════════════════✦ -->
+
+<h2>🚀 Featured Projects</h2>
+
+<table align="center" width="100%">
+  <thead>
+    <tr>
+      <th align="left">Project</th>
+      <th align="left">Description</th>
+      <th align="center">Tech Stack</th>
+      <th align="center">Status</th>
+      <th align="center">Repository</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <!-- CEYLON -->
+    <tr>
+      <td>
+        <a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity">
+          <strong>CEYLON<br>Legacy of Kingdoms</strong>
+        </a>
+      </td>
+      <td>
+        A historical 3D real-time strategy game inspired
+        by Sri Lanka's ancient kingdoms and civilizations.
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=unity,cs"
+             alt="Unity, C#"
+             height="32"/>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/In_Development-F59E0B?style=flat-square"
+             alt="In Development"/>
+      </td>
+      <td align="center">
+        <a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"
+               alt="GitHub"/>
+        </a>
+      </td>
+    </tr>
+    <!-- HARI MAGA AI -->
+    <tr>
+      <td>
+        <a href="https://github.com/teldigi5-wq/harimaga-ai">
+          <strong>Hari Maga AI</strong>
+        </a>
+      </td>
+      <td>
+        A trilingual government services platform for Sri Lanka.
+        Responsible for UI/UX design and frontend development.
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=html,css,js"
+             alt="HTML, CSS, JavaScript"
+             height="32"/>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Frontend_Contribution-3B82F6?style=flat-square"
+             alt="Frontend Contribution"/>
+      </td>
+      <td align="center">
+        <a href="https://github.com/teldigi5-wq/harimaga-ai">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"
+               alt="GitHub"/>
+        </a>
+      </td>
+    </tr>
+    <!-- C PROGRAMMING JOURNEY -->
+    <tr>
+      <td>
+        <a href="https://github.com/senithkuruvitage/C_Programming_Journey">
+          <strong>C Programming Journey</strong>
+        </a>
+      </td>
+      <td>
+        A structured collection of C programming exercises,
+        algorithms and problem-solving challenges.
+      </td>
+      <td align="center">
+        <img src="https://skillicons.dev/icons?i=c"
+             alt="C"
+             width="32" height="32"/>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/Ongoing-06B6D4?style=flat-square"
+             alt="Ongoing"/>
+      </td>
+      <td align="center">
+        <a href="https://github.com/senithkuruvitage/C_Programming_Journey">
+          <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"
+               alt="GitHub"/>
+        </a>
+      </td>
+    </tr>
+
+  </tbody>
+</table>
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/senithkuruvitage?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-DC143C?style=for-the-badge&logo=github&logoColor=white"
+         alt="Explore All Repositories"/>
+  </a>
+</p>
+
+<br>
+
 ## 🖥️ Technical Skills
 
 <table align="center">
