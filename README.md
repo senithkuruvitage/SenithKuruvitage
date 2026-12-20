@@ -76,8 +76,7 @@
         by Sri Lanka's ancient kingdoms and civilizations.
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/In_Development-F59E0B?style=flat-square"
-             alt="In Development"/>
+        In Development
       </td>
     </tr>
     <!-- HARI MAGA AI -->
@@ -91,8 +90,7 @@
         A trilingual government services platform for Sri Lanka.
         Responsible for UI/UX design and frontend development.
       <td align="center">
-        <img src="https://img.shields.io/badge/Frontend_Contribution-3B82F6?style=flat-square"
-             alt="Frontend Contribution"/>
+        Frontend Contribution
       </td>
     </tr>
     <!-- C PROGRAMMING JOURNEY -->
@@ -107,8 +105,7 @@
         algorithms and problem-solving challenges.
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/Ongoing-06B6D4?style=flat-square"
-             alt="Ongoing"/>
+        Ongoing
       </td>
     </tr>
 
