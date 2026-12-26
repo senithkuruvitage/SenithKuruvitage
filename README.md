@@ -90,7 +90,7 @@
         A trilingual government services platform for Sri Lanka.
         Responsible for UI/UX design and frontend development.
       <td align="center">
-        Frontend Contribution
+        UI/UX & Frontend Contribution
       </td>
     </tr>
     <!-- C PROGRAMMING JOURNEY -->
