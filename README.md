@@ -174,8 +174,8 @@ Technologies I have worked with or am actively learning through academic and per
 <tr>
 <td width="50%" valign="top" align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github_dark" />
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github" alt="GitHub statistics: stars, commits, pull requests, issues and contributed repositories" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&amp;show_icons=false&amp;hide_rank=false&amp;rank_icon=default&amp;custom_title=Senith%20Kuruvitage%27s%20GitHub%20Stats&amp;bg_color=161616&amp;title_color=FFFFFF&amp;text_color=B0B0B0&amp;icon_color=FFFFFF&amp;ring_color=DDDDDD&amp;border_color=777777&amp;border_radius=6" />
+    <img width="100%" src="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&amp;show_icons=false&amp;hide_rank=false&amp;rank_icon=default&amp;custom_title=Senith%20Kuruvitage%27s%20GitHub%20Stats&amp;bg_color=FFFFFF&amp;title_color=171717&amp;text_color=444444&amp;icon_color=222222&amp;ring_color=333333&amp;border_color=CCCCCC&amp;border_radius=6" alt="Senith Kuruvitage's GitHub statistics and circular rank" />
   </picture>
 <br/>
 <picture>
