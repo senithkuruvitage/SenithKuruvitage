@@ -18,7 +18,14 @@ for page in range(1, 101):
 else:
     raise RuntimeError("Repository pagination limit reached")
 repos = [r for r in repos if not r["fork"] and not r["private"]]
-languages = Counter(r["language"] for r in repos if r["language"])
+# Aggregate GitHub Linguist byte counts, not repository counts.
+languages = Counter()
+for repo in repos:
+    languages.update(api(f'repos/{USER}/{repo["name"]}/languages'))
+top_languages = languages.most_common(5)
+remaining = sum(languages.values()) - sum(v for _, v in top_languages)
+if remaining:
+    top_languages.append(("Other", remaining))
 user = api(f"users/{USER}")
 out = Path("stats")
 out.mkdir(exist_ok=True)
@@ -32,9 +39,9 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
         else:
             total = sum(languages.values()) or 1
             for i, (label, value) in enumerate(rows):
-                y = 86 + i*34
-                body.append(f'<text x="24" y="{y}" font-size="13">{html.escape(label)}</text><text x="456" y="{y}" text-anchor="end" font-size="13">{value}</text><rect x="24" y="{y+7}" width="432" height="5" rx="2" fill="{border}"/><rect x="24" y="{y+7}" width="{432*value/total:.1f}" height="5" rx="2" fill="{muted}"/>')
+                y = 82 + i*30
+                body.append(f'<text x="24" y="{y}" font-size="13">{html.escape(label)}</text><text x="456" y="{y}" text-anchor="end" font-size="13">{100*value/total:.1f}%</text><rect x="24" y="{y+7}" width="432" height="5" rx="2" fill="{border}"/><rect x="24" y="{y+7}" width="{432*value/total:.1f}" height="5" rx="2" fill="{muted}"/>')
         body.append(f'<text x="24" y="274" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("overview", "GitHub overview", [("Original public repositories",len(repos)),("Stars received",sum(r["stargazers_count"] for r in repos)),("Forks received",sum(r["forks_count"] for r in repos)),("Followers",user["followers"])])
-    card("languages", "Primary repository languages", languages.most_common(5) or [("No language data",0)])
+    card("languages", "Language distribution", top_languages or [("No language data",0)])
