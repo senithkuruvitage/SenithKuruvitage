@@ -28,7 +28,7 @@ out = Path("stats")
 out.mkdir(exist_ok=True)
 for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404040"),("light","#ffffff","#151515","#555555","#dddddd")]:
     def card(name, title, rows):
-        height = max(320, 105 + 23 * len(top_languages))
+        height = 320 if name == "overview" else max(320, 105 + 23 * len(top_languages))
         body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{height}" viewBox="0 0 480 {height}"><rect x="1" y="1" width="478" height="{height-2}" rx="16" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="30" font-size="10" letter-spacing="2" fill="{muted}">DEVELOPER ANALYTICS</text><text x="24" y="57" font-size="22" font-weight="bold">{title}</text>']
         if name == "overview":
             for i, (label, value) in enumerate(rows):
