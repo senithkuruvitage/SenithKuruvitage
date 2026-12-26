@@ -34,47 +34,42 @@ I enjoy combining creative design with logical problem-solving to build practica
 - Embedded systems and hardware prototyping
  
 
-<!-- Engineering direction: learning goals, not claims of expertise. -->
-<table>
-<tr><th align="left">How I approach development</th><th align="left">Current direction</th></tr>
-<tr><td valign="top">Build practical solutions.<br/>Design for usability.<br/>Test, document and improve.<br/>Keep code maintainable.</td><td valign="top">Software engineering fundamentals<br/>Artificial intelligence and machine learning<br/>Robotics and intelligent systems<br/>Interactive software and 3D development</td></tr>
-</table>
-
 <!-- ==================== 04 | FEATURED PROJECTS ==================== -->
 
 ## Featured Projects
 
-<!-- Project cards: edit descriptions, roles and links independently. -->
+<!-- Flagship project: original conceptual cover, not a gameplay screenshot. -->
+<a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity"><img width="100%" src="assets/banners/ceylon.svg" alt="CEYLON Legacy of Kingdoms project cover" /></a>
+
+### CEYLON — Legacy of Kingdoms
+
+A historical 3D strategy game inspired by Sri Lanka's kingdoms and civilizations. Developed independently using Unity, with a focus on interactive environments, game systems and historical storytelling.
+
+**Role:** Solo developer · **Status:** In development
+
+[Explore project](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)
+
+<!-- Supporting projects: two-column layout. -->
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/senithkuruvitage/network-studio">Network Studio</a></h3>
-      <sub>DESKTOP APPLICATION · WINDOWS / LINUX</sub>
-      <p>Network training and analysis with live capture, protocol inspection, traffic visualization and reporting.</p>
-      <strong>Contribution:</strong> UI/UX, frontend, Wireshark integration and desktop development for an office training project.
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity">CEYLON — Legacy of Kingdoms</a></h3>
-      <sub>UNITY · SOLO PROJECT · IN DEVELOPMENT</sub>
-      <p>Historical 3D strategy game inspired by Sri Lankan kingdoms and civilizations.</p>
-      <strong>Role:</strong> Game design and development.
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3><a href="https://github.com/teldigi5-wq/harimaga-ai">Hari Maga AI</a></h3>
-      <sub>WEB PLATFORM · TEAM PROJECT</sub>
-      <p>Trilingual digital platform for Sri Lankan government services.</p>
-      <strong>Contribution:</strong> UI/UX and frontend development.
-    </td>
-    <td valign="top">
-      <h3><a href="https://github.com/senithkuruvitage/C_Programming_Journey">C Programming Journey</a></h3>
-      <sub>C · INDEPENDENT LEARNING</sub>
-      <p>Programming exercises, algorithms and practical problem-solving projects.</p>
-      <strong>Status:</strong> Ongoing.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/senithkuruvitage/network-studio">Network Studio</a></h3>
+<sub>DESKTOP · WINDOWS / LINUX</sub>
+<p>Network training application with live capture, visualization and reporting.</p>
+<strong>Contribution:</strong> UI/UX, frontend and desktop integration for an office training project.
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/teldigi5-wq/harimaga-ai">Hari Maga AI</a></h3>
+<sub>WEB PLATFORM · TEAM PROJECT</sub>
+<p>Trilingual digital platform for Sri Lankan government services.</p>
+<strong>Contribution:</strong> UI/UX and frontend development.
+</td>
+</tr>
 </table>
+
+### C Programming Journey
+
+Independent learning repository covering C fundamentals, algorithms and practical exercises. [Explore repository](https://github.com/senithkuruvitage/C_Programming_Journey).
 
 <!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
 
@@ -217,13 +212,8 @@ Technologies I have worked with or am actively learning through academic and per
 
 ## GitHub Activity
 
-<!-- Contribution activity graph -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=senithkuruvitage&amp;bg_color=0d1117&amp;color=ffffff&amp;line=aaaaaa&amp;point=ffffff&amp;hide_border=true" />
-    <img width="95%" alt="GitHub contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=senithkuruvitage&amp;bg_color=ffffff&amp;color=222222&amp;line=555555&amp;point=000000&amp;hide_border=true" />
-  </picture>
-</p>
+<!-- Native GitHub contribution calendar is the reliable fallback. -->
+<p align="center"><a href="https://github.com/senithkuruvitage#contribution-graph">View contribution calendar and activity history on GitHub</a></p>
 
 <!-- Contribution streak -->
 <p align="center">
