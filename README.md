@@ -1,5 +1,5 @@
 <!-- ==================== 01 | HEADER & IDENTITY ==================== -->
-<img width="100%" alt="Senith Kuruvitage — Computer Science Undergraduate" src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:212121,100:000000&height=220&section=header&text=Senith%20Kuruvitage&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20Undergraduate&descSize=19&descAlignY=58&animation=fadeIn&stroke=777777&strokeWidth=1" />
+<img width="100%" alt="Senith Kuruvitage — Computer Science Undergraduate" src="assets/banners/profile-header.svg" />
 
 <div align="center">
   <h3>UI/UX Designer · Frontend Developer · Game Development Enthusiast</h3>
@@ -174,7 +174,7 @@ Technologies I have worked with or am actively learning through academic and per
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github_dark" />
-    <img width="70%" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github" />
+    <img width="65%" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github" />
   </picture>
 </p>
 
@@ -182,7 +182,7 @@ Technologies I have worked with or am actively learning through academic and per
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senithkuruvitage&amp;theme=github_dark" />
-    <img width="70%" alt="Most used repository languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senithkuruvitage&amp;theme=github" />
+    <img width="65%" alt="Most used repository languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senithkuruvitage&amp;theme=github" />
   </picture>
 </p>
 
