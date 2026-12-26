@@ -93,6 +93,23 @@
         UI/UX & Frontend Contribution
       </td>
     </tr>
+	  <!-- NETWORK STUDIO -->
+<tr>
+  <td>
+    <a href="https://github.com/senithkuruvitage/Network-Studio">
+      <strong>Network Studio</strong>
+    </a>
+  </td>
+  <td>
+    A cross-platform network analysis and training application
+    featuring live packet capture, protocol inspection,
+    interactive traffic visualization, and network diagnostics.
+    Designed for networking education and professional training.
+  </td>
+  <td align="center">
+    Released · Windows & Linux
+  </td>
+</tr>
     <!-- C PROGRAMMING JOURNEY -->
     <tr>
       <td>
