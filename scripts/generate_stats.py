@@ -1,5 +1,5 @@
 """Generate monochrome cards from public GitHub repository metadata."""
-import os, json, urllib.request, html
+import os, json, urllib.request, html, math
 from pathlib import Path
 from collections import Counter
 
@@ -28,17 +28,28 @@ out = Path("stats")
 out.mkdir(exist_ok=True)
 for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404040"),("light","#ffffff","#151515","#555555","#dddddd")]:
     def card(name, title, rows):
-        height = max(290, 112 + 30 * len(top_languages))
+        height = max(320, 105 + 23 * len(top_languages))
         body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{height}" viewBox="0 0 480 {height}"><rect x="1" y="1" width="478" height="{height-2}" rx="16" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="30" font-size="10" letter-spacing="2" fill="{muted}">DEVELOPER ANALYTICS</text><text x="24" y="57" font-size="22" font-weight="bold">{title}</text>']
         if name == "overview":
             for i, (label, value) in enumerate(rows):
-                x, y = 24 + (i % 2)*220, 76 + (i // 2)*88
-                body.append(f'<rect x="{x}" y="{y}" width="212" height="78" rx="9" fill="{bg}" stroke="{border}"/><text x="{x+14}" y="{y+32}" font-size="27" font-weight="bold">{value}</text><text x="{x+14}" y="{y+57}" font-size="12" fill="{muted}">{html.escape(label)}</text>')
+                x, y = 24, 76 + i*48
+                body.append(f'<rect x="{x}" y="{y}" width="432" height="42" rx="9" fill="{bg}" stroke="{border}"/><text x="{x+418}" y="{y+28}" text-anchor="end" font-size="23" font-weight="bold">{value}</text><text x="{x+14}" y="{y+26}" font-size="12" fill="{muted}">{html.escape(label)}</text>')
         else:
             total = sum(languages.values()) or 1
+            palette = ["#eeeeee","#bcbcbc","#929292","#707070","#535353","#3c3c3c"] if theme == "dark" else ["#222222","#454545","#666666","#888888","#aaaaaa","#cccccc"]
+            radius = 73
+            circumference = 2 * math.pi * radius
+            offset = 0
+            body.append(f'<circle cx="365" cy="160" r="{radius}" fill="none" stroke="{border}" stroke-width="28"/>')
             for i, (label, value) in enumerate(rows):
-                y = 82 + i*30
-                body.append(f'<text x="24" y="{y}" font-size="13">{html.escape(label)}</text><text x="456" y="{y}" text-anchor="end" font-size="13">{100*value/total:.1f}%</text><rect x="24" y="{y+7}" width="432" height="5" rx="2" fill="{border}"/><rect x="24" y="{y+7}" width="{432*value/total:.1f}" height="5" rx="2" fill="{muted}"/>')
+                y = 83 + i*23
+                shade = palette[i % len(palette)]
+                length = circumference * value / total
+                if length > 0:
+                    body.append(f'<circle cx="365" cy="160" r="{radius}" fill="none" stroke="{shade}" stroke-width="28" stroke-dasharray="{max(0,length-1):.3f} {circumference:.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 365 160)"/>')
+                offset += length
+                body.append(f'<rect x="24" y="{y-10}" width="9" height="9" rx="2" fill="{shade}"/><text x="40" y="{y}" font-size="12">{html.escape(label)}</text><text x="245" y="{y}" text-anchor="end" font-size="12">{100*value/total:.1f}%</text>')
+            body.append(f'<text x="365" y="157" text-anchor="middle" font-size="24" font-weight="bold">{len(languages)}</text><text x="365" y="177" text-anchor="middle" font-size="11" fill="{muted}">LANGUAGES</text>')
         body.append(f'<text x="24" y="{height-16}" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("overview", "GitHub overview", [("Original public repositories",len(repos)),("Stars received",sum(r["stargazers_count"] for r in repos)),("Forks received",sum(r["forks_count"] for r in repos)),("Followers",user["followers"])])
