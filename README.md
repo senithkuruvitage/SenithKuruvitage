@@ -38,38 +38,13 @@ I enjoy combining creative design with logical problem-solving to build practica
 
 ## Featured Projects
 
-<!-- Flagship project: original conceptual cover, not a gameplay screenshot. -->
-<a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity"><img width="100%" src="assets/banners/ceylon.svg" alt="CEYLON Legacy of Kingdoms project cover" /></a>
-
-### CEYLON — Legacy of Kingdoms
-
-A historical 3D strategy game inspired by Sri Lanka's kingdoms and civilizations. Developed independently using Unity, with a focus on interactive environments, game systems and historical storytelling.
-
-**Role:** Solo developer · **Status:** In development
-
-[Explore project](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)
-
-<!-- Supporting projects: two-column layout. -->
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/senithkuruvitage/network-studio">Network Studio</a></h3>
-<sub>DESKTOP · WINDOWS / LINUX</sub>
-<p>Network training application with live capture, visualization and reporting.</p>
-<strong>Contribution:</strong> UI/UX, frontend and desktop integration for an office training project.
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/teldigi5-wq/harimaga-ai">Hari Maga AI</a></h3>
-<sub>WEB PLATFORM · TEAM PROJECT</sub>
-<p>Trilingual digital platform for Sri Lankan government services.</p>
-<strong>Contribution:</strong> UI/UX and frontend development.
-</td>
-</tr>
-</table>
-
-### C Programming Journey
-
-Independent learning repository covering C fundamentals, algorithms and practical exercises. [Explore repository](https://github.com/senithkuruvitage/C_Programming_Journey).
+<!-- Project showcase: compact, consistent layout. -->
+| Project | Description | Role / Status |
+| :--- | :--- | :--- |
+| [**CEYLON — Legacy of Kingdoms**](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity) | Historical 3D strategy game built with Unity. | Solo developer · In development |
+| [**Network Studio**](https://github.com/senithkuruvitage/network-studio) | Desktop network training and analysis application. | UI/UX, frontend and desktop integration · Windows / Linux |
+| [**Hari Maga AI**](https://github.com/teldigi5-wq/harimaga-ai) | Trilingual digital government services platform. | UI/UX and frontend · Team project |
+| [**C Programming Journey**](https://github.com/senithkuruvitage/C_Programming_Journey) | C fundamentals and practical programming exercises. | Independent learning · Ongoing |
 
 <!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
 
@@ -215,8 +190,17 @@ Technologies I have worked with or am actively learning through academic and per
 <!-- Native GitHub contribution calendar is the reliable fallback. -->
 <p align="center"><a href="https://github.com/senithkuruvitage#contribution-graph">View contribution calendar and activity history on GitHub</a></p>
 
-<!-- Contribution streak -->
+<!-- Contribution streak: adaptive monochrome styling. -->
 <p align="center">
-  <img width="85%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&theme=dark&background=0D1117&hide_border=true&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=dark&amp;background=101010&amp;border=404040&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=B0B0B0" />
+    <img width="85%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=default&amp;background=FFFFFF&amp;border=DDDDDD&amp;ring=222222&amp;fire=222222&amp;currStreakLabel=222222&amp;sideLabels=222222&amp;currStreakNum=222222&amp;sideNums=222222&amp;dates=555555" />
+  </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stats/activity-dark.svg" />
+    <img width="98%" src="stats/activity-light.svg" alt="Recent public GitHub events, last 30 days, limited to latest 100 events" />
+  </picture>
+</p>
