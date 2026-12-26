@@ -24,11 +24,17 @@ out = Path("stats")
 out.mkdir(exist_ok=True)
 for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404040"),("light","#ffffff","#151515","#555555","#dddddd")]:
     def card(name, title, rows):
-        body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250"><rect x="1" y="1" width="478" height="248" rx="12" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="37" font-size="19" font-weight="bold">{title}</text>']
-        for i, (label, value) in enumerate(rows):
-            y = 70 + i * 30
-            body.append(f'<text x="24" y="{y}" font-size="14" fill="{muted}">{html.escape(str(label))}</text><text x="456" y="{y}" text-anchor="end" font-size="15" font-weight="bold">{html.escape(str(value))}</text>')
-        body.append(f'<text x="24" y="231" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
+        body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290"><rect x="1" y="1" width="478" height="288" rx="16" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="30" font-size="10" letter-spacing="2" fill="{muted}">DEVELOPER ANALYTICS</text><text x="24" y="57" font-size="22" font-weight="bold">{title}</text>']
+        if name == "overview":
+            for i, (label, value) in enumerate(rows):
+                x, y = 24 + (i % 2)*220, 76 + (i // 2)*88
+                body.append(f'<rect x="{x}" y="{y}" width="212" height="78" rx="9" fill="{bg}" stroke="{border}"/><text x="{x+14}" y="{y+32}" font-size="27" font-weight="bold">{value}</text><text x="{x+14}" y="{y+57}" font-size="12" fill="{muted}">{html.escape(label)}</text>')
+        else:
+            total = sum(languages.values()) or 1
+            for i, (label, value) in enumerate(rows):
+                y = 86 + i*34
+                body.append(f'<text x="24" y="{y}" font-size="13">{html.escape(label)}</text><text x="456" y="{y}" text-anchor="end" font-size="13">{value}</text><rect x="24" y="{y+7}" width="432" height="5" rx="2" fill="{border}"/><rect x="24" y="{y+7}" width="{432*value/total:.1f}" height="5" rx="2" fill="{muted}"/>')
+        body.append(f'<text x="24" y="274" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("overview", "GitHub overview", [("Original public repositories",len(repos)),("Stars received",sum(r["stargazers_count"] for r in repos)),("Forks received",sum(r["forks_count"] for r in repos)),("Followers",user["followers"])])
     card("languages", "Primary repository languages", languages.most_common(5) or [("No language data",0)])
