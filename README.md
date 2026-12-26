@@ -118,17 +118,6 @@ Technologies I have worked with or am actively learning through academic and per
         <sub>Blender · Canva</sub>
       </td>
     </tr>
-    <!-- Networking & Analysis -->
-    <tr>
-      <td align="left">
-        <strong>Networking & Analysis</strong>
-      </td>
-      <td align="left">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Wireshark_icon.svg" alt="Wireshark" height="40" />
-        <br/>
-        <sub>Wireshark · TShark · Dumpcap · Packet Analysis</sub>
-      </td>
-    </tr>
     <!-- Development Tools -->
     <tr>
       <td align="left">
@@ -184,16 +173,16 @@ Technologies I have worked with or am actively learning through academic and per
 <!-- Account overview: public data available to the stats service. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;icon_color=AAAAAA" />
-    <img width="70%" alt="GitHub account statistics" src="https://github-readme-stats.vercel.app/api?username=senithkuruvitage&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=111111&amp;text_color=333333&amp;icon_color=555555" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github_dark" />
+    <img width="70%" alt="GitHub account statistics" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github" />
   </picture>
 </p>
 
 <!-- Language distribution measures repository code, not proficiency. -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=senithkuruvitage&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FFFFFF&amp;text_color=C9D1D9&amp;icon_color=AAAAAA" />
-    <img width="70%" alt="Most used repository languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=senithkuruvitage&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=FFFFFF&amp;title_color=111111&amp;text_color=333333&amp;icon_color=555555" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senithkuruvitage&amp;theme=github_dark" />
+    <img width="70%" alt="Most used repository languages" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=senithkuruvitage&amp;theme=github" />
   </picture>
 </p>
 
@@ -216,14 +205,3 @@ Technologies I have worked with or am actively learning through academic and per
   <img width="85%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&theme=dark&background=0D1117&hide_border=true&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" />
 </p>
 
----
-
-<!-- ==================== 09 | FOOTER ==================== -->
-
-<div align="center">
-  <strong>Learn continuously. Design thoughtfully. Build with purpose.</strong>
-  <br/><br/>
-  Thank you for visiting my GitHub profile.
-</div>
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=soft&color=0:000000,50:555555,100:000000&height=65&section=footer" />
