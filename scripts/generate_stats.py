@@ -73,7 +73,7 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
             body.append(f'<text x="365" y="157" text-anchor="middle" font-size="24" font-weight="bold">{len(languages)}</text><text x="365" y="177" text-anchor="middle" font-size="11" fill="{muted}">LANGUAGES</text>')
         body.append(f'<text x="24" y="{height-16}" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
-    # Compact summary; the circle displays real stars, not an invented rank.
+    # Compact summary with a community-style activity rank (not an official GitHub grade).
     rows = [("Total stars earned",sum(r["stargazers_count"] for r in repos)),("Commits (last year)",collection["totalCommitContributions"]),("Total PRs",metrics["pullRequests"]["totalCount"]),("Total issues",metrics["issues"]["totalCount"]),("Repositories committed to (year)",collection["totalRepositoriesWithContributedCommits"])]
     body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230"><rect x="1" y="1" width="478" height="228" rx="8" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="32" font-size="19" font-weight="bold">Senith Kuruvitage’s GitHub Stats</text>']
     for i,(label,value) in enumerate(rows):
