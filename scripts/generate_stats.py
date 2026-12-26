@@ -24,6 +24,27 @@ for repo in repos:
     languages.update(api(f'repos/{USER}/{repo["name"]}/languages'))
 top_languages = languages.most_common()
 user = api(f"users/{USER}")
+# Public contribution metrics from GitHub GraphQL.
+from datetime import datetime, timezone, timedelta
+end = datetime.now(timezone.utc)
+start = end - timedelta(days=365)
+query = """query($login:String!, $from:DateTime!, $to:DateTime!) {
+ user(login:$login) {
+ pullRequests { totalCount }
+ issues { totalCount }
+ contributionsCollection(from:$from,to:$to) {
+ totalCommitContributions
+ totalRepositoriesWithContributedCommits
+ }
+ }
+}"""
+req = urllib.request.Request("https://api.github.com/graphql", data=json.dumps({"query":query,"variables":{"login":USER,"from":start.isoformat(),"to":end.isoformat()}}).encode(), headers={"Authorization":"Bearer "+os.environ["GITHUB_TOKEN"],"Content-Type":"application/json","User-Agent":"profile-statistics"})
+with urllib.request.urlopen(req, timeout=30) as response:
+    result = json.load(response)
+if result.get("errors"):
+    raise RuntimeError(str(result["errors"]))
+metrics = result["data"]["user"]
+collection = metrics["contributionsCollection"]
 out = Path("stats")
 out.mkdir(exist_ok=True)
 for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404040"),("light","#ffffff","#151515","#555555","#dddddd")]:
@@ -52,7 +73,14 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
             body.append(f'<text x="365" y="157" text-anchor="middle" font-size="24" font-weight="bold">{len(languages)}</text><text x="365" y="177" text-anchor="middle" font-size="11" fill="{muted}">LANGUAGES</text>')
         body.append(f'<text x="24" y="{height-16}" font-size="11" fill="{muted}">Public data · excludes forks</text></g></svg>')
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
-    card("overview", "GitHub overview", [("Original public repositories",len(repos)),("Stars received",sum(r["stargazers_count"] for r in repos)),("Forks received",sum(r["forks_count"] for r in repos)),("Followers",user["followers"])])
+    # Compact summary; the circle displays real stars, not an invented rank.
+    rows = [("Total stars earned",sum(r["stargazers_count"] for r in repos)),("Commits (last year)",collection["totalCommitContributions"]),("Total PRs",metrics["pullRequests"]["totalCount"]),("Total issues",metrics["issues"]["totalCount"]),("Repositories committed to (year)",collection["totalRepositoriesWithContributedCommits"])]
+    body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230"><rect x="1" y="1" width="478" height="228" rx="8" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="32" font-size="19" font-weight="bold">Senith Kuruvitage’s GitHub Stats</text>']
+    for i,(label,value) in enumerate(rows):
+        y = 65+i*29
+        body.append(f'<text x="24" y="{y}" font-size="13" fill="{muted}">{html.escape(label)}</text><text x="285" y="{y}" text-anchor="end" font-size="15" font-weight="bold">{value:,}</text>')
+    body.append(f'<circle cx="390" cy="123" r="45" fill="none" stroke="{border}" stroke-width="7"/><text x="390" y="122" text-anchor="middle" font-size="24" font-weight="bold">{rows[0][1]}</text><text x="390" y="141" text-anchor="middle" font-size="10" fill="{muted}">STARS</text><text x="24" y="216" font-size="10" fill="{muted}">Public GitHub data</text></g></svg>')
+    (out / f"overview-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("languages", "Language distribution", top_languages or [("No language data",0)])
 
     # Recent public events: GitHub exposes a limited event history, not total contributions.
