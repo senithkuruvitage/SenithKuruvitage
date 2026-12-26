@@ -39,12 +39,12 @@ I enjoy combining creative design with logical problem-solving to build practica
 ## Featured Projects
 
 <!-- Project showcase: compact, consistent layout. -->
-| Project | Description | Role / Status |
+| Project | Description | Status |
 | :--- | :--- | :--- |
-| [**CEYLON — Legacy of Kingdoms**](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity) | Historical 3D strategy game built with Unity. | Solo developer · In development |
-| [**Network Studio**](https://github.com/senithkuruvitage/network-studio) | Desktop network training and analysis application. | UI/UX, frontend and desktop integration · Windows / Linux |
-| [**Hari Maga AI**](https://github.com/teldigi5-wq/harimaga-ai) | Trilingual digital government services platform. | UI/UX and frontend · Team project |
-| [**C Programming Journey**](https://github.com/senithkuruvitage/C_Programming_Journey) | C fundamentals and practical programming exercises. | Independent learning · Ongoing |
+| [**CEYLON — Legacy of Kingdoms**](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity) | A historical 3D real-time strategy game built with Unity, exploring Sri Lanka's kingdoms through immersive environments, settlement development and historical storytelling. | In development |
+| [**Network Studio**](https://github.com/senithkuruvitage/network-studio) | A cross-platform desktop application for network education and analysis, featuring live packet capture, protocol inspection, traffic visualization and report generation. | Released · Windows & Linux |
+| [**Hari Maga AI**](https://github.com/teldigi5-wq/harimaga-ai) | A trilingual digital government services platform designed to simplify access to public services, guided workflows and AI-assisted support in Sri Lanka. | Team project |
+| [**C Programming Journey**](https://github.com/senithkuruvitage/C_Programming_Journey) | A structured collection of C programming exercises and practical projects focused on programming fundamentals, algorithms, memory management and problem-solving. | Ongoing |
 
 <!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
 
@@ -169,13 +169,13 @@ Technologies I have worked with or am actively learning through academic and per
 
 ## GitHub Statistics
 
-<!-- Left: overview and contribution streak. Right: language distribution. -->
+<!-- Left: GitHub summary statistics and contribution streak. Right: language distribution. -->
 <table align="center">
 <tr>
 <td width="50%" valign="top" align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stats/overview-dark.svg" />
-    <img width="100%" src="stats/overview-light.svg" alt="Public repository statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github_dark" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=senithkuruvitage&amp;theme=github" alt="GitHub statistics: stars, commits, pull requests, issues and contributed repositories" />
   </picture>
 <br/>
 <picture>
@@ -192,4 +192,4 @@ Technologies I have worked with or am actively learning through academic and per
 </tr>
 </table>
 
-<sub>Repository counts exclude forks and private repositories. Language percentages measure detected code bytes, not proficiency.</sub>
+<sub>Summary statistics use public GitHub data as reported by the card provider. Language percentages measure detected code bytes in original public repositories, not proficiency.</sub>
