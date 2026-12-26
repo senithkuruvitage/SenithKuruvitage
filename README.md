@@ -2,7 +2,7 @@
 <img width="100%" alt="Senith Kuruvitage — Computer Science Undergraduate" src="assets/banners/profile-header.svg" />
 
 <div align="center">
-  <h3>UI/UX Designer · Frontend Developer · Game Development Enthusiast</h3>
+  <h3>Computer Science Undergraduate · Software Development · AI &amp; Robotics Interests</h3>
   <img alt="Developer interests" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=808080&center=true&vCenter=true&width=650&lines=Designing+meaningful+digital+experiences;Building+practical+software+solutions;Exploring+computer+science+and+technology" />
   <br/>
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=senithkuruvitage&color=333333&style=flat-square&label=PROFILE+VIEWS" />
@@ -19,22 +19,26 @@
 
 ## About Me
 
-I am a B.Sc. (Hons) in Computer Science undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), based in Sri Lanka. My interests span software development, user experience design, interactive applications, and computer networking.
+I am a B.Sc. (Hons) in Computer Science undergraduate at the Sri Lanka Institute of Information Technology (SLIIT), based in Sri Lanka. My interests span software engineering, artificial intelligence, robotics and human-centered software design.
 
 I enjoy combining creative design with logical problem-solving to build practical, accessible, and maintainable digital experiences. I am currently strengthening my programming fundamentals through C and hands-on projects while exploring new technologies across software and hardware development.
 
-<details>
-<summary><strong>Explore my areas of interest</strong></summary>
+### Areas of Interest
 
 
 - Computer science, algorithms and problem-solving
 - UI/UX design and frontend engineering
 - Desktop and mobile application development
 - Game development and 3D modeling
-- Computer networking and packet analysis
+- Artificial intelligence, machine learning and robotics
 - Embedded systems and hardware prototyping
+ 
 
-</details>
+<!-- Engineering direction: learning goals, not claims of expertise. -->
+<table>
+<tr><th align="left">How I approach development</th><th align="left">Current direction</th></tr>
+<tr><td valign="top">Build practical solutions.<br/>Design for usability.<br/>Test, document and improve.<br/>Keep code maintainable.</td><td valign="top">Software engineering fundamentals<br/>Artificial intelligence and machine learning<br/>Robotics and intelligent systems<br/>Interactive software and 3D development</td></tr>
+</table>
 
 <!-- ==================== 04 | FEATURED PROJECTS ==================== -->
 
@@ -189,7 +193,7 @@ Technologies I have worked with or am actively learning through academic and per
 - Strengthening C programming fundamentals, memory management and problem-solving skills.
 - Developing a deeper understanding of software architecture and backend development.
 - Improving responsive interfaces, accessibility and maintainable frontend code.
-- Exploring game systems, interactive 3D environments and network analysis.
+- Building foundations in Python, mathematics, artificial intelligence and robotics.
 
 <!-- ==================== 07 | GITHUB STATISTICS ==================== -->
 
@@ -203,11 +207,11 @@ Technologies I have worked with or am actively learning through academic and per
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg" />
-    <img width="48%" src="stats/languages-light.svg" alt="Primary repository languages" />
+    <img width="48%" src="stats/languages-light.svg" alt="Programming language distribution by code bytes" />
   </picture>
 </p>
 
-<sub>Counts exclude forks and private repositories. Languages count repositories, not proficiency.</sub>
+<sub>Counts exclude forks and private repositories. Language percentages represent GitHub-detected code bytes across original public repositories, not proficiency.</sub>
 
 <!-- ==================== 08 | GITHUB ACTIVITY ==================== -->
 
