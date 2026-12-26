@@ -169,38 +169,27 @@ Technologies I have worked with or am actively learning through academic and per
 
 ## GitHub Statistics
 
-<!-- Automatically generated statistics; visible without expanding. -->
-<p align="center">
-  <picture>
+<!-- Left: overview and contribution streak. Right: language distribution. -->
+<table align="center">
+<tr>
+<td width="50%" valign="top" align="center">
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="stats/overview-dark.svg" />
-    <img width="48%" src="stats/overview-light.svg" alt="Public repository statistics" />
+    <img width="100%" src="stats/overview-light.svg" alt="Public repository statistics" />
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg" />
-    <img width="48%" src="stats/languages-light.svg" alt="Programming language distribution by code bytes" />
-  </picture>
-</p>
-
-<sub>Counts exclude forks and private repositories. Language percentages represent GitHub-detected code bytes across original public repositories, not proficiency.</sub>
-
-<!-- ==================== 08 | GITHUB ACTIVITY ==================== -->
-
-## GitHub Activity
-
-<!-- Native GitHub contribution calendar is the reliable fallback. -->
-<p align="center"><a href="https://github.com/senithkuruvitage#contribution-graph">View contribution calendar and activity history on GitHub</a></p>
-
-<!-- Contribution streak: adaptive monochrome styling. -->
-<p align="center">
-  <picture>
+<br/>
+<picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=dark&amp;background=101010&amp;border=404040&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=B0B0B0" />
-    <img width="85%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=default&amp;background=FFFFFF&amp;border=DDDDDD&amp;ring=222222&amp;fire=222222&amp;currStreakLabel=222222&amp;sideLabels=222222&amp;currStreakNum=222222&amp;sideNums=222222&amp;dates=555555" />
+    <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=default&amp;background=FFFFFF&amp;border=DDDDDD&amp;ring=222222&amp;fire=222222&amp;currStreakLabel=222222&amp;sideLabels=222222&amp;currStreakNum=222222&amp;sideNums=222222&amp;dates=555555" />
   </picture>
-</p>
+</td>
+<td width="50%" valign="top" align="center">
+<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg" />
+    <img width="100%" src="stats/languages-light.svg" alt="Programming language distribution by code bytes" />
+  </picture>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stats/activity-dark.svg" />
-    <img width="98%" src="stats/activity-light.svg" alt="Recent public GitHub events, last 30 days, limited to latest 100 events" />
-  </picture>
-</p>
+<sub>Repository counts exclude forks and private repositories. Language percentages measure detected code bytes, not proficiency.</sub>
