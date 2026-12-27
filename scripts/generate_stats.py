@@ -1,4 +1,4 @@
-"""Generate monochrome cards from public GitHub repository metadata."""
+"""Generate colored analytics cards from public GitHub repository metadata."""
 import os, json, urllib.request, html, math
 from pathlib import Path
 from collections import Counter
@@ -47,10 +47,13 @@ metrics = result["data"]["user"]
 collection = metrics["contributionsCollection"]
 out = Path("stats")
 out.mkdir(exist_ok=True)
-for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404040"),("light","#ffffff","#151515","#555555","#dddddd")]:
+for theme, bg, fg, muted, border in [("dark","#161b2b","#e6edf7","#aabbd4","#36435c"),("light","#f5f8ff","#17233d","#475569","#cbd5e1")]:
+    accent = "#a78bfa" if theme == "dark" else "#6d28d9"
+    cyan = "#67e8f9" if theme == "dark" else "#087e99"
+    language_colors = {"C#":"#178600","JavaScript":"#f1e05a","C":"#555555","CSS":"#663399","Python":"#3572A5","C++":"#f34b7d","ShaderLab":"#9b4f96","Go":"#00ADD8","GDScript":"#355570","TypeScript":"#3178c6","HTML":"#e34c26","PowerShell":"#012456","XML":"#0060ac","NSIS":"#a0e0a0","HLSL":"#aace60","Shell":"#89e051","Batchfile":"#C1F12E"}
     def card(name, title, rows):
         height = 320 if name == "overview" else max(320, 105 + 23 * len(top_languages))
-        body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{height}" viewBox="0 0 480 {height}"><rect x="1" y="1" width="478" height="{height-2}" rx="16" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="30" font-size="10" letter-spacing="2" fill="{muted}">DEVELOPER ANALYTICS</text><text x="24" y="57" font-size="22" font-weight="bold">{title}</text>']
+        body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="{height}" viewBox="0 0 480 {height}"><rect x="1" y="1" width="478" height="{height-2}" rx="16" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="30" font-size="10" letter-spacing="2" fill="{muted}">DEVELOPER ANALYTICS</text><text x="24" y="57" font-size="22" font-weight="bold" fill="{cyan}">{title}</text>']
         if name == "overview":
             for i, (label, value) in enumerate(rows):
                 x, y = 24, 76 + i*48
@@ -64,10 +67,10 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
             body.append(f'<circle cx="365" cy="160" r="{radius}" fill="none" stroke="{border}" stroke-width="28"/>')
             for i, (label, value) in enumerate(rows):
                 y = 83 + i*23
-                shade = palette[i % len(palette)]
+                shade = language_colors.get(label, palette[i % len(palette)])
                 length = circumference * value / total
                 if length > 0:
-                    body.append(f'<circle cx="365" cy="160" r="{radius}" fill="none" stroke="{shade}" stroke-width="28" stroke-dasharray="{max(0,length-1):.3f} {circumference:.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 365 160)"/>')
+                    body.append(f'<circle cx="365" cy="160" r="{radius}" fill="none" stroke="{shade}" stroke-width="28" stroke-dasharray="{length:.3f} {circumference:.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 365 160)"/>')
                 offset += length
                 body.append(f'<rect x="24" y="{y-10}" width="9" height="9" rx="2" fill="{shade}"/><text x="40" y="{y}" font-size="12">{html.escape(label)}</text><text x="245" y="{y}" text-anchor="end" font-size="12">{100*value/total:.1f}%</text>')
             body.append(f'<text x="365" y="157" text-anchor="middle" font-size="24" font-weight="bold">{len(languages)}</text><text x="365" y="177" text-anchor="middle" font-size="11" fill="{muted}">LANGUAGES</text>')
@@ -75,14 +78,14 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
         (out / f"{name}-{theme}.svg").write_text("".join(body), encoding="utf-8")
     # Compact summary with a community-style activity rank (not an official GitHub grade).
     rows = [("Total stars earned",sum(r["stargazers_count"] for r in repos)),("Commits (last year)",collection["totalCommitContributions"]),("Total PRs",metrics["pullRequests"]["totalCount"]),("Total issues",metrics["issues"]["totalCount"]),("Repositories committed to (year)",collection["totalRepositoriesWithContributedCommits"])]
-    body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230"><rect x="1" y="1" width="478" height="228" rx="8" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="32" font-size="19" font-weight="bold">Senith Kuruvitage’s GitHub Stats</text>']
+    body = [f'<svg xmlns="http://www.w3.org/2000/svg" width="480" height="230" viewBox="0 0 480 230"><rect x="1" y="1" width="478" height="228" rx="8" fill="{bg}" stroke="{border}"/><g font-family="Arial,sans-serif" fill="{fg}"><text x="24" y="32" font-size="19" font-weight="bold" fill="{cyan}">Senith Kuruvitage’s GitHub Stats</text>']
     for i,(label,value) in enumerate(rows):
         y = 65+i*29
-        body.append(f'<text x="24" y="{y}" font-size="13" fill="{muted}">{html.escape(label)}</text><text x="285" y="{y}" text-anchor="end" font-size="15" font-weight="bold">{value:,}</text>')
+        body.append(f'<text x="24" y="{y}" font-size="13" fill="{muted}">{html.escape(label)}</text><text x="285" y="{y}" text-anchor="end" font-size="15" font-weight="bold" fill="{cyan}">{value:,}</text>')
     score = sum(w * min(v/t, 1) for v,t,w in [(rows[0][1],100,25),(rows[1][1],1000,35),(rows[2][1],50,20),(rows[3][1],25,10),(user["followers"],100,10)])
     grade = next(g for threshold,g in [(95,"S"),(80,"A+"),(65,"A"),(50,"B+"),(35,"B"),(20,"C+"),(0,"C")] if score >= threshold)
     arc = 2*math.pi*45
-    body.append(f'<circle cx="390" cy="123" r="45" fill="none" stroke="{border}" stroke-width="7"/><circle cx="390" cy="123" r="45" fill="none" stroke="{fg}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{arc*score/100:.2f} {arc:.2f}" transform="rotate(-90 390 123)"/><text x="390" y="130" text-anchor="middle" font-size="26" font-weight="bold">{grade}</text><text x="390" y="185" text-anchor="middle" font-size="10" fill="{muted}">ACTIVITY RANK</text><text x="24" y="216" font-size="10" fill="{muted}">Public data · custom activity rank</text></g></svg>')
+    body.append(f'<circle cx="390" cy="123" r="45" fill="none" stroke="{border}" stroke-width="7"/><circle cx="390" cy="123" r="45" fill="none" stroke="{accent}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{arc*score/100:.2f} {arc:.2f}" transform="rotate(-90 390 123)"/><text x="390" y="130" text-anchor="middle" font-size="26" font-weight="bold" fill="{accent}">{grade}</text><text x="390" y="185" text-anchor="middle" font-size="10" fill="{muted}">ACTIVITY RANK</text><text x="24" y="216" font-size="10" fill="{muted}">Public data · custom activity rank</text></g></svg>')
     (out / f"overview-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("languages", "Language distribution", top_languages or [("No language data",0)])
 
