@@ -8,6 +8,7 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=senithkuruvitage&color=333333&style=flat-square&label=PROFILE+VIEWS" />
   <br/><br/>
   <!-- ==================== 02 | CONTACT LINKS ==================== -->
+  <a href="https://senithkuruvitage.github.io/senith-portfolio/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Portfolio-181818?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" /></a>
   <a href="mailto:senith.p.m.kuruvitage20@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-181818?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/senithpmk"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/senithkuruvitage"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" /></a>
@@ -38,13 +39,20 @@ I enjoy combining creative design with logical problem-solving to build practica
 
 ## Featured Projects
 
-<!-- Project showcase: compact, consistent layout. -->
-| Project | Description | Status |
+<!-- Project showcase: public repositories and published portfolio case studies. -->
+<p align="center">
+  <strong>Selected software, interactive experiences and computer science projects.</strong><br/>
+  Explore the implementation, development process and available project media in my <a href="https://senithkuruvitage.github.io/senith-portfolio/">personal portfolio</a>.
+</p>
+
+| Project | Description & Technologies | Status |
 | :--- | :--- | :--- |
-| [**CEYLON — Legacy of Kingdoms**](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity) | A historical 3D real-time strategy game built with Unity, exploring Sri Lanka's kingdoms through immersive environments, settlement development and historical storytelling. | In development |
-| [**Network Studio**](https://github.com/senithkuruvitage/network-studio) | A cross-platform desktop application for network education and analysis, featuring live packet capture, protocol inspection, traffic visualization and report generation. | Released · Windows & Linux |
-| [**Hari Maga AI**](https://github.com/teldigi5-wq/harimaga-ai) | A trilingual digital government services platform designed to simplify access to public services, guided workflows and AI-assisted support in Sri Lanka. | Team project |
-| [**C Programming Journey**](https://github.com/senithkuruvitage/C_Programming_Journey) | A structured collection of C programming exercises and practical projects focused on programming fundamentals, algorithms, memory management and problem-solving. | Ongoing |
+| **[CEYLON — Legacy of Kingdoms](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/ceylon-legacy-of-kingdoms/) | Historical strategy and exploration game inspired by Sri Lanka, with settlement simulation, resource management and heritage-inspired environments.<br><sub>Unity 6 · C# · URP · Blender</sub> | In development |
+| **[Network Studio](https://github.com/senithkuruvitage/network-studio)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/network-studio/) · [Releases](https://github.com/senithkuruvitage/network-studio/releases) | Desktop network education workspace featuring authorized packet capture, protocol inspection, traffic visualization, classroom exercises and reporting.<br><sub>Go · JavaScript · HTML/CSS · Wireshark tools</sub> | Desktop preview / Windows pilot |
+| **[Hari Maga AI](https://github.com/teldigi5-wq/harimaga-ai)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/hari-maga-ai/) | Trilingual government-service competition prototype with guided citizen workflows, service discovery and AI-assisted navigation.<br><sub>Multilingual web interface · Responsive design</sub> | Competition prototype |
+| **[The Last Exit](https://github.com/senithkuruvitage/the-last-exit)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/the-last-exit/) | Puzzle-survival game featuring timed escape challenges, flooding, access-card puzzles and campaign progression.<br><sub>Godot · GDScript</sub> | Playable build v0.9 |
+| **[C Programming Journey](https://github.com/senithkuruvitage/C_Programming_Journey)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/c-programming-journey/) | Structured C exercises, assessments and practical programs for developing programming fundamentals and independent problem-solving.<br><sub>C17 · GCC · Linux · Vim</sub> | Ongoing |
+| **[Personal Portfolio](https://github.com/senithkuruvitage/senith-portfolio)**<br>[Visit website](https://senithkuruvitage.github.io/senith-portfolio/) | Responsive developer portfolio with filterable projects, dedicated case-study pages, accessible themes and optional project media.<br><sub>React · TypeScript · Vite · GitHub Pages</sub> | Published |
 
 <!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
 
