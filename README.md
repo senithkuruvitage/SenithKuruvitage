@@ -179,8 +179,8 @@ Technologies I have worked with or am actively learning through academic and per
   </picture>
 <br/>
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=dark&amp;background=101010&amp;border=404040&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;dates=B0B0B0" />
-    <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=default&amp;background=FFFFFF&amp;border=DDDDDD&amp;ring=222222&amp;fire=222222&amp;currStreakLabel=222222&amp;sideLabels=222222&amp;currStreakNum=222222&amp;sideNums=222222&amp;dates=555555" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=dark&amp;background=161B2B&amp;border=36435C&amp;ring=A78BFA&amp;fire=67E8F9&amp;currStreakLabel=A78BFA&amp;sideLabels=AABBD4&amp;currStreakNum=67E8F9&amp;sideNums=67E8F9&amp;dates=AABBD4" />
+    <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=senithkuruvitage&amp;theme=default&amp;background=F5F8FF&amp;border=CBD5E1&amp;ring=6D28D9&amp;fire=087E99&amp;currStreakLabel=6D28D9&amp;sideLabels=475569&amp;currStreakNum=087E99&amp;sideNums=087E99&amp;dates=475569" />
   </picture>
 </td>
 <td width="50%" valign="top" align="center">
