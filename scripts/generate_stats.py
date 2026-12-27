@@ -79,7 +79,10 @@ for theme, bg, fg, muted, border in [("dark","#101010","#ffffff","#b0b0b0","#404
     for i,(label,value) in enumerate(rows):
         y = 65+i*29
         body.append(f'<text x="24" y="{y}" font-size="13" fill="{muted}">{html.escape(label)}</text><text x="285" y="{y}" text-anchor="end" font-size="15" font-weight="bold">{value:,}</text>')
-    body.append(f'<circle cx="390" cy="123" r="45" fill="none" stroke="{border}" stroke-width="7"/><text x="390" y="122" text-anchor="middle" font-size="24" font-weight="bold">{rows[0][1]}</text><text x="390" y="141" text-anchor="middle" font-size="10" fill="{muted}">STARS</text><text x="24" y="216" font-size="10" fill="{muted}">Public GitHub data</text></g></svg>')
+    score = sum(w * min(v/t, 1) for v,t,w in [(rows[0][1],100,25),(rows[1][1],1000,35),(rows[2][1],50,20),(rows[3][1],25,10),(user["followers"],100,10)])
+    grade = next(g for threshold,g in [(95,"S"),(80,"A+"),(65,"A"),(50,"B+"),(35,"B"),(20,"C+"),(0,"C")] if score >= threshold)
+    arc = 2*math.pi*45
+    body.append(f'<circle cx="390" cy="123" r="45" fill="none" stroke="{border}" stroke-width="7"/><circle cx="390" cy="123" r="45" fill="none" stroke="{fg}" stroke-width="7" stroke-linecap="round" stroke-dasharray="{arc*score/100:.2f} {arc:.2f}" transform="rotate(-90 390 123)"/><text x="390" y="130" text-anchor="middle" font-size="26" font-weight="bold">{grade}</text><text x="390" y="185" text-anchor="middle" font-size="10" fill="{muted}">ACTIVITY RANK</text><text x="24" y="216" font-size="10" fill="{muted}">Public data · custom activity rank</text></g></svg>')
     (out / f"overview-{theme}.svg").write_text("".join(body), encoding="utf-8")
     card("languages", "Language distribution", top_languages or [("No language data",0)])
 
