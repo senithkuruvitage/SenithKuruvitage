@@ -44,8 +44,9 @@ flowchart LR
     B["● CURRENT<br/>B.Sc. (Hons) CS<br/>SLIIT"]
     I["Internship<br/>Planned"]
     M["M.Sc.<br/>Future Goal"]
-    A --> T --> B
-    B -.-> I -.-> M
+    A --> B -.-> M
+    A --> T
+    B -.-> I
     style B stroke:#2ea043,stroke-width:3px
     style I stroke-dasharray:5 5
     style M stroke-dasharray:5 5
