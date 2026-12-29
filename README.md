@@ -134,7 +134,7 @@ I enjoy combining creative design with logical problem-solving to build practica
 <tbody>
 <tr>
 <td width="23%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/Automatic-Titration-System">Automatic Titration System</a></strong></td>
-<td width="62%" valign="middle">Embedded automation project for laboratory titration.<br><sub>ESP32 · C++ · Arduino</sub></td>
+<td width="62%" valign="middle">ESP32-based embedded automation project for laboratory titration, combining firmware and hardware control for automated liquid dispensing.<br><sub>ESP32 · C++ · Arduino</sub></td>
 <td width="15%" valign="middle">Prototype</td>
 </tr>
 </tbody>
