@@ -50,14 +50,7 @@ I enjoy combining creative design with logical problem-solving to build practica
 | :--- | :--- | :--- |
 | **[SentiMind-AI](https://github.com/senithkuruvitage/SentiMind-AI)** | Sentiment analysis learning project exploring natural language processing and machine learning.<br><sub>Python · Jupyter</sub> | In development |
 
-### 02 · Game Development
-
-| Project | Description & Technologies | Status |
-| :--- | :--- | :--- |
-| **[CEYLON — Legacy of Kingdoms](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/ceylon-legacy-of-kingdoms/) | Historical strategy and exploration game inspired by Sri Lanka, with settlement simulation, resource management and heritage-inspired environments.<br><sub>Unity 6 · C# · URP · Blender</sub> | In development |
-| **[The Last Exit](https://github.com/senithkuruvitage/the-last-exit)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/the-last-exit/) | Puzzle-survival game featuring timed escape challenges, flooding, access-card puzzles and campaign progression.<br><sub>Godot · GDScript</sub> | Playable build v0.9 |
-
-### 03 · Software Engineering
+### 02 · Software Engineering
 
 | Project | Description & Technologies | Status |
 | :--- | :--- | :--- |
@@ -65,6 +58,13 @@ I enjoy combining creative design with logical problem-solving to build practica
 | **[Network Studio](https://github.com/senithkuruvitage/network-studio)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/network-studio/) · [Releases](https://github.com/senithkuruvitage/network-studio/releases) | Desktop network education workspace featuring authorized packet capture, protocol inspection, traffic visualization, classroom exercises and reporting.<br><sub>Go · JavaScript · HTML/CSS · Wireshark tools</sub> | Desktop preview / Windows pilot |
 | **[Personal Portfolio](https://github.com/senithkuruvitage/senith-portfolio)**<br>[Visit website](https://senithkuruvitage.github.io/senith-portfolio/) | Responsive developer portfolio with filterable projects, dedicated case-study pages, accessible themes and optional project media.<br><sub>React · TypeScript · Vite · GitHub Pages</sub> | Published |
 | **[C Programming Journey](https://github.com/senithkuruvitage/C_Programming_Journey)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/c-programming-journey/) | Structured C exercises, assessments and practical programs for developing programming fundamentals and independent problem-solving.<br><sub>C17 · GCC · Linux · Vim</sub> | Ongoing |
+
+### 03 · Game Development
+
+| Project | Description & Technologies | Status |
+| :--- | :--- | :--- |
+| **[CEYLON — Legacy of Kingdoms](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/ceylon-legacy-of-kingdoms/) | Historical strategy and exploration game inspired by Sri Lanka, with settlement simulation, resource management and heritage-inspired environments.<br><sub>Unity 6 · C# · URP · Blender</sub> | In development |
+| **[The Last Exit](https://github.com/senithkuruvitage/the-last-exit)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/the-last-exit/) | Puzzle-survival game featuring timed escape challenges, flooding, access-card puzzles and campaign progression.<br><sub>Godot · GDScript</sub> | Playable build v0.9 |
 
 ### 04 · Engineering & Simulation
 
