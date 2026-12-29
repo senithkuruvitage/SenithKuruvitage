@@ -35,24 +35,23 @@ I enjoy combining creative design with logical problem-solving to build practica
 - Embedded systems and hardware prototyping
  
 
-## Technical Development Roadmap
-
-My learning direction connects mathematical foundations and computer science fundamentals with practical engineering and intelligent systems.
+## Academic & Career Roadmap
 
 ```mermaid
 flowchart TD
-    M["Mathematics and Physics"] --> C["Computer Science Fundamentals"]
-    P["Programming Fundamentals"] --> C
-    C --> S["Software Engineering"]
-    C --> A["Artificial Intelligence and Machine Learning"]
-    S --> G["Game Development and 3D"]
-    S --> R["Robotics and Embedded Systems"]
-    A --> R
-    G --> E["Engineering and Simulation"]
-    R --> E
+    A["ACADEMIC FOUNDATION<br/>G.C.E. Advanced Level<br/>Physical Science Stream<br/>Combined Mathematics · Physics · Chemistry"]
+    T["Science Teaching<br/>Educational Institute"]
+    B["● CURRENT STAGE<br/>B.Sc. (Hons) in Computer Science<br/>SLIIT<br/>Undergraduate · In Progress"]
+    I["NEXT CAREER MILESTONE<br/>Internship<br/>Planned"]
+    M["FUTURE GOAL<br/>Master of Science (M.Sc.)<br/>Specialization to be determined"]
+    A --> T --> B
+    B -.-> I -.-> M
+    style B stroke:#2ea043,stroke-width:3px
+    style I stroke-dasharray:5 5
+    style M stroke-dasharray:5 5
 ```
 
-<sub>Learning roadmap — represents current interests and future development goals, not completed qualifications or mastery.</sub>
+<sub>Academic and career journey. Dashed connections indicate future milestones.</sub>
 
 ---
 
