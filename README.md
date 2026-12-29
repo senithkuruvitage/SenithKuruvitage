@@ -38,12 +38,12 @@ I enjoy combining creative design with logical problem-solving to build practica
 ## Academic & Career Roadmap
 
 ```mermaid
-flowchart TD
-    A["ACADEMIC FOUNDATION<br/>G.C.E. Advanced Level<br/>Physical Science Stream<br/>Combined Mathematics · Physics · Chemistry"]
+flowchart LR
+    A["G.C.E. A/L<br/>Physical Science"]
     T["Science Teaching<br/>Educational Institute"]
-    B["● CURRENT STAGE<br/>B.Sc. (Hons) in Computer Science<br/>SLIIT<br/>Undergraduate · In Progress"]
-    I["NEXT CAREER MILESTONE<br/>Internship<br/>Planned"]
-    M["FUTURE GOAL<br/>Master of Science (M.Sc.)<br/>Specialization to be determined"]
+    B["● CURRENT<br/>B.Sc. (Hons) CS<br/>SLIIT"]
+    I["Internship<br/>Planned"]
+    M["M.Sc.<br/>Future Goal"]
     A --> T --> B
     B -.-> I -.-> M
     style B stroke:#2ea043,stroke-width:3px
@@ -51,7 +51,7 @@ flowchart TD
     style M stroke-dasharray:5 5
 ```
 
-<sub>Academic and career journey. Dashed connections indicate future milestones.</sub>
+<sub>A/L: Combined Mathematics · Physics · Chemistry | B.Sc.: Computer Science — In Progress | M.Sc.: Specialization to be determined.</sub>
 
 ---
 
