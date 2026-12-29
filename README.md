@@ -46,32 +46,104 @@ I enjoy combining creative design with logical problem-solving to build practica
 
 ### 01 · AI & Machine Learning
 
-| Project | Description & Technologies | Status |
-| :--- | :--- | :--- |
-| **[SentiMind-AI](https://github.com/senithkuruvitage/SentiMind-AI)** | Sentiment analysis learning project exploring natural language processing and machine learning.<br><sub>Python · Jupyter</sub> | In development |
+<table width="100%">
+<thead>
+<tr>
+<th width="18%" align="left">Project</th>
+<th width="62%" align="left">Description &amp; Technologies</th>
+<th width="20%" align="left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/SentiMind-AI">SentiMind-AI</a></strong></td>
+<td width="62%" valign="middle">Sentiment analysis learning project exploring natural language processing and machine learning.<br><sub>Python · Jupyter</sub></td>
+<td width="20%" valign="middle">In development</td>
+</tr>
+</tbody>
+</table>
 
 ### 02 · Software Engineering
 
-| Project | Description & Technologies | Status |
-| :--- | :--- | :--- |
-| **[Hari Maga AI](https://github.com/teldigi5-wq/harimaga-ai)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/hari-maga-ai/) | Trilingual government-service competition prototype with guided citizen workflows, service discovery and AI-assisted navigation.<br><sub>Multilingual web interface · Responsive design</sub> | Competition prototype |
-| **[Network Studio](https://github.com/senithkuruvitage/network-studio)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/network-studio/) · [Releases](https://github.com/senithkuruvitage/network-studio/releases) | Desktop network education workspace featuring authorized packet capture, protocol inspection, traffic visualization, classroom exercises and reporting.<br><sub>Go · JavaScript · HTML/CSS · Wireshark tools</sub> | Desktop preview / Windows pilot |
-| **[Personal Portfolio](https://github.com/senithkuruvitage/senith-portfolio)**<br>[Visit website](https://senithkuruvitage.github.io/senith-portfolio/) | Responsive developer portfolio with filterable projects, dedicated case-study pages, accessible themes and optional project media.<br><sub>React · TypeScript · Vite · GitHub Pages</sub> | Published |
-| **[C Programming Journey](https://github.com/senithkuruvitage/C_Programming_Journey)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/c-programming-journey/) | Structured C exercises, assessments and practical programs for developing programming fundamentals and independent problem-solving.<br><sub>C17 · GCC · Linux · Vim</sub> | Ongoing |
+<table width="100%">
+<thead>
+<tr>
+<th width="18%" align="left">Project</th>
+<th width="62%" align="left">Description &amp; Technologies</th>
+<th width="20%" align="left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/teldigi5-wq/harimaga-ai">Hari Maga AI</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/projects/hari-maga-ai/">Case study</a></td>
+<td width="62%" valign="middle">Trilingual government-service competition prototype with guided citizen workflows, service discovery and AI-assisted navigation.<br><sub>Multilingual web interface · Responsive design</sub></td>
+<td width="20%" valign="middle">Competition prototype</td>
+</tr>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/network-studio">Network Studio</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/projects/network-studio/">Case study</a> · <a href="https://github.com/senithkuruvitage/network-studio/releases">Releases</a></td>
+<td width="62%" valign="middle">Desktop network education workspace featuring authorized packet capture, protocol inspection, traffic visualization, classroom exercises and reporting.<br><sub>Go · JavaScript · HTML/CSS · Wireshark tools</sub></td>
+<td width="20%" valign="middle">Desktop preview / Windows pilot</td>
+</tr>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/senith-portfolio">Personal Portfolio</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/">Visit website</a></td>
+<td width="62%" valign="middle">Responsive developer portfolio with filterable projects, dedicated case-study pages, accessible themes and optional project media.<br><sub>React · TypeScript · Vite · GitHub Pages</sub></td>
+<td width="20%" valign="middle">Published</td>
+</tr>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/C_Programming_Journey">C Programming Journey</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/projects/c-programming-journey/">Case study</a></td>
+<td width="62%" valign="middle">Structured C exercises, assessments and practical programs for developing programming fundamentals and independent problem-solving.<br><sub>C17 · GCC · Linux · Vim</sub></td>
+<td width="20%" valign="middle">Ongoing</td>
+</tr>
+</tbody>
+</table>
 
 ### 03 · Game Development
 
-| Project | Description & Technologies | Status |
-| :--- | :--- | :--- |
-| **[CEYLON — Legacy of Kingdoms](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/ceylon-legacy-of-kingdoms/) | Historical strategy and exploration game inspired by Sri Lanka, with settlement simulation, resource management and heritage-inspired environments.<br><sub>Unity 6 · C# · URP · Blender</sub> | In development |
-| **[The Last Exit](https://github.com/senithkuruvitage/the-last-exit)**<br>[Case study](https://senithkuruvitage.github.io/senith-portfolio/projects/the-last-exit/) | Puzzle-survival game featuring timed escape challenges, flooding, access-card puzzles and campaign progression.<br><sub>Godot · GDScript</sub> | Playable build v0.9 |
+<table width="100%">
+<thead>
+<tr>
+<th width="18%" align="left">Project</th>
+<th width="62%" align="left">Description &amp; Technologies</th>
+<th width="20%" align="left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity">CEYLON — Legacy of Kingdoms</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/projects/ceylon-legacy-of-kingdoms/">Case study</a></td>
+<td width="62%" valign="middle">Historical strategy and exploration game inspired by Sri Lanka, with settlement simulation, resource management and heritage-inspired environments.<br><sub>Unity 6 · C# · URP · Blender</sub></td>
+<td width="20%" valign="middle">In development</td>
+</tr>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/the-last-exit">The Last Exit</a></strong><br><a href="https://senithkuruvitage.github.io/senith-portfolio/projects/the-last-exit/">Case study</a></td>
+<td width="62%" valign="middle">Puzzle-survival game featuring timed escape challenges, flooding, access-card puzzles and campaign progression.<br><sub>Godot · GDScript</sub></td>
+<td width="20%" valign="middle">Playable build v0.9</td>
+</tr>
+</tbody>
+</table>
 
 ### 04 · Engineering & Simulation
 
-| Project | Description & Technologies | Status |
-| :--- | :--- | :--- |
-| **[Automatic Titration System](https://github.com/senithkuruvitage/Automatic-Titration-System)** | Embedded automation project for laboratory titration.<br><sub>ESP32 · C++ · Arduino</sub> | Prototype |
-| **[Advanced Naval Battle Simulator](https://github.com/senithkuruvitage/Advanced-Naval-Battle-Simulator)** | Naval battle simulation project exploring computational modeling.<br><sub>C++ · Simulation</sub> | Project repository |
+<table width="100%">
+<thead>
+<tr>
+<th width="18%" align="left">Project</th>
+<th width="62%" align="left">Description &amp; Technologies</th>
+<th width="20%" align="left">Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/Automatic-Titration-System">Automatic Titration System</a></strong></td>
+<td width="62%" valign="middle">Embedded automation project for laboratory titration.<br><sub>ESP32 · C++ · Arduino</sub></td>
+<td width="20%" valign="middle">Prototype</td>
+</tr>
+<tr>
+<td width="18%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/Advanced-Naval-Battle-Simulator">Advanced Naval Battle Simulator</a></strong></td>
+<td width="62%" valign="middle">Naval battle simulation project exploring computational modeling.<br><sub>C++ · Simulation</sub></td>
+<td width="20%" valign="middle">Project repository</td>
+</tr>
+</tbody>
+</table>
 
 <!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
 
