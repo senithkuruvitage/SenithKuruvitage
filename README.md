@@ -35,27 +35,6 @@ I enjoy combining creative design with logical problem-solving to build practica
 - Embedded systems and hardware prototyping
  
 
-## Academic & Career Roadmap
-
-```mermaid
-flowchart LR
-    A["G.C.E. A/L<br/>Physical Science"]
-    T["Science Teaching<br/>Educational Institute"]
-    B["● CURRENT<br/>B.Sc. (Hons) CS<br/>SLIIT"]
-    I["Internship<br/>Planned"]
-    M["M.Sc.<br/>Future Goal"]
-    A --> B -.-> M
-    A --> T
-    B -.-> I
-    style B stroke:#2ea043,stroke-width:3px
-    style I stroke-dasharray:5 5
-    style M stroke-dasharray:5 5
-```
-
-<sub>A/L: Combined Mathematics · Physics · Chemistry | B.Sc.: Computer Science — In Progress | M.Sc.: Specialization to be determined.</sub>
-
----
-
 <!-- ==================== 04 | PROJECT SHOWCASE ==================== -->
 
 ## Project Showcase
