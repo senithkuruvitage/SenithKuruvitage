@@ -35,71 +35,24 @@ I enjoy combining creative design with logical problem-solving to build practica
 - Embedded systems and hardware prototyping
  
 
-## Flagship Projects
+## Technical Development Roadmap
 
-Selected projects highlighting system design across interactive software, embedded automation and machine learning.
-
-### CEYLON — Legacy of Kingdoms
-
-A solo Unity 6 historical strategy and exploration game inspired by Sri Lanka.
+My learning direction connects mathematical foundations and computer science fundamentals with practical engineering and intelligent systems.
 
 ```mermaid
-flowchart LR
-    P[Player] --> UI[Menu and HUD]
-    UI --> C[Session bootstrap]
-    C --> F[Free Kingdom prototype]
-    F --> G[Gameplay simulation]
-    F --> W[World simulation]
-    F --> V[RTS and player views]
-    G --> E[Economy and construction]
-    W --> R[Unity 6 / URP]
-    V --> R
-    C -.-> S[Settings, localization and save foundation]
+flowchart TD
+    M["Mathematics and Physics"] --> C["Computer Science Fundamentals"]
+    P["Programming Fundamentals"] --> C
+    C --> S["Software Engineering"]
+    C --> A["Artificial Intelligence and Machine Learning"]
+    S --> G["Game Development and 3D"]
+    S --> R["Robotics and Embedded Systems"]
+    A --> R
+    G --> E["Engineering and Simulation"]
+    R --> E
 ```
 
-**Engineering focus:** modular gameplay systems, shared world state, dual-perspective controls and heritage-inspired 3D environments.
-
-[Repository](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity) · [Full architecture](https://github.com/senithkuruvitage/CEYLON-Legacy-of-Kingdoms-unity#system-architecture) · Early development
-
-### Automatic Titration System
-
-An ESP32-based laboratory automation prototype combining embedded firmware, sensing and mechanical control.
-
-```mermaid
-flowchart LR
-    U[User interface] --> C[ESP32 control]
-    C --> D[Syringe dosing]
-    C --> M[Magnetic stirring]
-    D --> B[Solution]
-    M --> B
-    B --> S[pH and temperature sensors]
-    S --> C
-    C --> L[Experimental data]
-    L --> R[Reports]
-```
-
-**Engineering focus:** sensor feedback, controlled dosing, mixing and experimental data recording.
-
-[Repository](https://github.com/senithkuruvitage/Automatic-Titration-System) · Prototype / development
-
-### SentiMind-AI
-
-A Python learning project exploring sentiment classification and natural language processing.
-
-```mermaid
-flowchart LR
-    D[Text dataset] --> P[Text preprocessing]
-    P --> F[Feature representation]
-    F --> M[Model training]
-    M --> E[Evaluation]
-    M --> I[Sentiment prediction]
-```
-
-**Learning focus:** text preprocessing, machine learning and sentiment classification. The diagram represents the intended ML workflow, not a verified production pipeline.
-
-[Repository](https://github.com/senithkuruvitage/SentiMind-AI) · In development
-
-<sub>Architecture diagrams are simplified logical views based on project documentation; prototype and planned components are not claims of production readiness.</sub>
+<sub>Learning roadmap — represents current interests and future development goals, not completed qualifications or mastery.</sub>
 
 ---
 
