@@ -40,7 +40,7 @@ I enjoy combining creative design with logical problem-solving to build practica
 ## Project Showcase
 
 <p align="center">
-  <strong>Selected projects across four areas of computer science and engineering.</strong><br/>
+  <strong>Selected projects across five areas of computer science and engineering.</strong><br/>
   Explore available case studies and project media in my <a href="https://senithkuruvitage.github.io/senith-portfolio/">personal portfolio</a>.
 </p>
 
@@ -121,7 +121,7 @@ I enjoy combining creative design with logical problem-solving to build practica
 </tbody>
 </table>
 
-### 04 · Engineering & Simulation
+### 04 · Hardware & Robotics
 
 <table width="100%">
 <thead>
@@ -137,6 +137,20 @@ I enjoy combining creative design with logical problem-solving to build practica
 <td width="62%" valign="middle">Embedded automation project for laboratory titration.<br><sub>ESP32 · C++ · Arduino</sub></td>
 <td width="15%" valign="middle">Prototype</td>
 </tr>
+</tbody>
+</table>
+
+### 05 · Engineering & Simulation
+
+<table width="100%">
+<thead>
+<tr>
+<th width="23%" align="left">Project</th>
+<th width="62%" align="left">Description &amp; Technologies</th>
+<th width="15%" align="left">Status</th>
+</tr>
+</thead>
+<tbody>
 <tr>
 <td width="23%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/Advanced-Naval-Battle-Simulator">Advanced Naval Battle Simulator</a></strong></td>
 <td width="62%" valign="middle">Naval battle simulation project exploring computational modeling.<br><sub>C++ · Simulation</sub></td>
