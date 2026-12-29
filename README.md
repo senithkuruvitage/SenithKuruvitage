@@ -153,7 +153,7 @@ I enjoy combining creative design with logical problem-solving to build practica
 <tbody>
 <tr>
 <td width="23%" valign="middle"><strong><a href="https://github.com/senithkuruvitage/Advanced-Naval-Battle-Simulator">Advanced Naval Battle Simulator</a></strong></td>
-<td width="62%" valign="middle">Naval battle simulation project exploring computational modeling.<br><sub>C++ · Simulation</sub></td>
+<td width="62%" valign="middle">C++-based naval battle simulation project exploring computational modeling and the representation of naval engagements in a simulated environment.<br><sub>C++ · Simulation</sub></td>
 <td width="15%" valign="middle">Project repository</td>
 </tr>
 </tbody>
