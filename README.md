@@ -107,13 +107,13 @@ Technologies I have worked with or am actively learning through academic and per
 
 <p align="center"><strong>↓</strong></p>
 
-<table width="100%">
+<table width="100%" align="center">
   <tr>
-    <td width="20%" align="center" valign="middle"><a href="#featured-ai-machine-learning"><sub>01</sub><br/><strong>AI &amp; Machine<br/>Learning</strong></a></td>
-    <td width="20%" align="center" valign="middle"><a href="#featured-software-engineering"><sub>02</sub><br/><strong>Software<br/>Engineering</strong></a></td>
-    <td width="20%" align="center" valign="middle"><a href="#featured-game-development"><sub>03</sub><br/><strong>Game<br/>Development</strong></a></td>
-    <td width="20%" align="center" valign="middle"><a href="#featured-hardware-robotics"><sub>04</sub><br/><strong>Hardware &amp;<br/>Robotics</strong></a></td>
-    <td width="20%" align="center" valign="middle"><a href="#featured-engineering-simulation"><sub>05</sub><br/><strong>Engineering &amp;<br/>Simulation</strong></a></td>
+    <td width="169" align="center" valign="middle"><a href="#featured-ai-machine-learning"><sub>01</sub><br/><strong>AI &amp; Machine<br/>Learning</strong></a></td>
+    <td width="169" align="center" valign="middle"><a href="#featured-software-engineering"><sub>02</sub><br/><strong>Software<br/>Engineering</strong></a></td>
+    <td width="169" align="center" valign="middle"><a href="#featured-game-development"><sub>03</sub><br/><strong>Game<br/>Development</strong></a></td>
+    <td width="169" align="center" valign="middle"><a href="#featured-hardware-robotics"><sub>04</sub><br/><strong>Hardware &amp;<br/>Robotics</strong></a></td>
+    <td width="169" align="center" valign="middle"><a href="#featured-engineering-simulation"><sub>05</sub><br/><strong>Engineering &amp;<br/>Simulation</strong></a></td>
   </tr>
 </table>
 
