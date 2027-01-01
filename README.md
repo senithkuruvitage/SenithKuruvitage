@@ -95,14 +95,23 @@ Technologies I have worked with or am actively learning through academic and per
   </tbody>
 </table>
 
-<!-- ==================== 05 | PROJECT SHOWCASE ==================== -->
+<!-- ==================== 05 | FEATURED PROJECTS ==================== -->
 
-## Project Showcase
+<a name="featured-projects"></a>
+<h1 align="center">Featured Projects</h1>
 
 <p align="center">
   <strong>Selected projects across five areas of computer science and engineering.</strong><br/>
   Explore available case studies and project media in my <a href="https://senithkuruvitage.github.io/senith-portfolio/">personal portfolio</a>.
 </p>
+
+<p align="center">
+  <strong>↓</strong><br/>
+  <a href="#featured-ai-machine-learning"><strong>01 · AI &amp; Machine Learning</strong></a> &nbsp;·&nbsp; <a href="#featured-software-engineering"><strong>02 · Software Engineering</strong></a> &nbsp;·&nbsp; <a href="#featured-game-development"><strong>03 · Game Development</strong></a><br/>
+  <a href="#featured-hardware-robotics"><strong>04 · Hardware &amp; Robotics</strong></a> &nbsp;·&nbsp; <a href="#featured-engineering-simulation"><strong>05 · Engineering &amp; Simulation</strong></a>
+</p>
+
+<a name="featured-ai-machine-learning"></a>
 
 ### 01 · AI & Machine Learning
 
@@ -122,6 +131,8 @@ Technologies I have worked with or am actively learning through academic and per
 </tr>
 </tbody>
 </table>
+
+<a name="featured-software-engineering"></a>
 
 ### 02 · Software Engineering
 
@@ -157,6 +168,8 @@ Technologies I have worked with or am actively learning through academic and per
 </tbody>
 </table>
 
+<a name="featured-game-development"></a>
+
 ### 03 · Game Development
 
 <table width="100%">
@@ -180,6 +193,8 @@ Technologies I have worked with or am actively learning through academic and per
 </tr>
 </tbody>
 </table>
+
+<a name="featured-hardware-robotics"></a>
 
 ### 04 · Hardware & Robotics
 
@@ -222,6 +237,8 @@ Technologies I have worked with or am actively learning through academic and per
     <td width="20%" height="42" align="center" valign="top"><sub>Upcoming&nbsp;Project</sub></td>
   </tr>
 </table>
+
+<a name="featured-engineering-simulation"></a>
 
 ### 05 · Engineering & Simulation
 
