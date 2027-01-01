@@ -143,20 +143,23 @@ I enjoy combining creative design with logical problem-solving to build practica
 <!-- Hardware & Robotics · Project image gallery -->
 <table width="100%">
   <tr>
-    <td width="20%" align="center" valign="top">
+    <td width="20%" align="center" valign="middle">
       <img src="assets/hardware/automatic-titration-system.webp" alt="Automatic Titration System" width="142" />
-      <br/>
-      <sub><strong>Automatic Titration<br/>System</strong></sub>
     </td>
-    <td width="20%" align="center" valign="top">
+    <td width="20%" align="center" valign="middle">
       <img src="assets/hardware/hydro-shield.webp" alt="Hydro Shield" width="142" />
-      <br/>
-      <sub><strong>Hydro Shield</strong></sub>
     </td>
-    <!-- Reserved slots: transparent spacers keep all five columns equally wide on GitHub. -->
-    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
-    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
-    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
+    <!-- Replace the placeholder images and their captions as new hardware projects are added. -->
+    <td width="20%" align="center" valign="middle"><img src="assets/hardware/empty-slot.svg" alt="Future project image placeholder" width="142" /></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hardware/empty-slot.svg" alt="Future project image placeholder" width="142" /></td>
+    <td width="20%" align="center" valign="middle"><img src="assets/hardware/empty-slot.svg" alt="Future project image placeholder" width="142" /></td>
+  </tr>
+  <tr>
+    <td width="20%" align="center"><sub>Automatic&nbsp;Titration&nbsp;System</sub></td>
+    <td width="20%" align="center"><sub>Hydro&nbsp;Shield</sub></td>
+    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
+    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
+    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
   </tr>
 </table>
 
