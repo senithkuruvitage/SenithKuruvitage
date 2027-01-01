@@ -144,19 +144,19 @@ I enjoy combining creative design with logical problem-solving to build practica
 <table width="100%">
   <tr>
     <td width="20%" align="center" valign="top">
-      <img src="assets/hardware/automatic-titration-system.webp" alt="Automatic Titration System" height="105" />
+      <img src="assets/hardware/automatic-titration-system.webp" alt="Automatic Titration System" width="142" />
       <br/>
-      <sub><strong>Automatic Titration System</strong></sub>
+      <sub><strong>Automatic Titration<br/>System</strong></sub>
     </td>
     <td width="20%" align="center" valign="top">
-      <img src="assets/hardware/hydro-shield.webp" alt="Hydro Shield" height="105" />
+      <img src="assets/hardware/hydro-shield.webp" alt="Hydro Shield" width="142" />
       <br/>
       <sub><strong>Hydro Shield</strong></sub>
     </td>
-    <!-- Reserved slots for future hardware projects -->
-    <td width="20%">&nbsp;</td>
-    <td width="20%">&nbsp;</td>
-    <td width="20%">&nbsp;</td>
+    <!-- Reserved slots: transparent spacers keep all five columns equally wide on GitHub. -->
+    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
+    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
+    <td width="20%" align="center"><img src="assets/hardware/empty-slot.svg" width="142" alt="" /></td>
   </tr>
 </table>
 
