@@ -155,11 +155,11 @@ I enjoy combining creative design with logical problem-solving to build practica
     <td width="20%" align="center" valign="middle"><img src="assets/hardware/empty-slot.svg" alt="Future project image placeholder" width="142" /></td>
   </tr>
   <tr>
-    <td width="20%" align="center"><sub>Automatic&nbsp;Titration&nbsp;System</sub></td>
-    <td width="20%" align="center"><sub>Hydro&nbsp;Shield</sub></td>
-    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
-    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
-    <td width="20%" align="center"><sub>Upcoming&nbsp;Project</sub></td>
+    <td width="20%" align="center" valign="middle"><small>Automatic&nbsp;Titration&nbsp;System</small></td>
+    <td width="20%" align="center" valign="middle"><small>Hydro&nbsp;Shield</small></td>
+    <td width="20%" align="center" valign="middle"><small>Upcoming&nbsp;Project</small></td>
+    <td width="20%" align="center" valign="middle"><small>Upcoming&nbsp;Project</small></td>
+    <td width="20%" align="center" valign="middle"><small>Upcoming&nbsp;Project</small></td>
   </tr>
 </table>
 
