@@ -35,7 +35,67 @@ I enjoy combining creative design with logical problem-solving to build practica
 - Embedded systems and hardware prototyping
  
 
-<!-- ==================== 04 | PROJECT SHOWCASE ==================== -->
+<!-- ==================== 04 | TECHNICAL SKILLS & TOOLS ==================== -->
+
+## Technical Skills & Tools
+
+Technologies I have worked with or am actively learning through academic and personal projects.
+
+<!-- Two aligned four-category groups in a single GitHub-compatible grid. -->
+<table width="100%">
+  <thead>
+    <tr>
+      <th width="18%" align="left">Category</th>
+      <th width="32%" align="left">Technologies &amp; Tools</th>
+      <th width="18%" align="left">Category</th>
+      <th width="32%" align="left">Technologies &amp; Tools</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td width="18%" valign="middle"><strong>Programming Languages</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=c,python&amp;theme=dark" alt="C · Python" height="28" />
+        <br/>
+        <sub>C · Python</sub></td>
+      <td width="18%" valign="middle"><strong>Design &amp; 3D Modeling</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=blender&amp;theme=dark" alt="Blender · Canva" height="28" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" height="28" />
+        <br/>
+        <sub>Blender · Canva</sub></td>
+    </tr>
+    <tr>
+      <td width="18%" valign="middle"><strong>Frontend Development</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&amp;theme=dark" alt="HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS" height="28" />
+        <br/>
+        <sub>HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS</sub></td>
+      <td width="18%" valign="middle"><strong>Development Tools</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode&amp;theme=dark" alt="Git · GitHub · Docker · Vim · VS Code" height="28" />
+        <br/>
+        <sub>Git · GitHub · Docker · Vim · VS Code</sub></td>
+    </tr>
+    <tr>
+      <td width="18%" valign="middle"><strong>Mobile Development</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&amp;theme=dark" alt="Flutter · Dart · Android Studio" height="28" />
+        <br/>
+        <sub>Flutter · Dart · Android Studio</sub></td>
+      <td width="18%" valign="middle"><strong>Operating Systems</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=linux,windows&amp;theme=dark" alt="Linux · Windows" height="28" />
+        <br/>
+        <sub>Linux · Windows</sub></td>
+    </tr>
+    <tr>
+      <td width="18%" valign="middle"><strong>Game Development</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=unity,godot&amp;theme=dark" alt="Unity · Godot" height="28" />
+        <br/>
+        <sub>Unity · Godot</sub></td>
+      <td width="18%" valign="middle"><strong>Embedded Systems</strong></td>
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino · Cirkit Designer" height="28" /> &nbsp; <img src="https://img.shields.io/badge/Cirkit%20Designer-333333?style=flat-square" alt="Cirkit Designer" />
+        <br/>
+        <sub>Arduino · Cirkit Designer</sub></td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ==================== 05 | PROJECT SHOWCASE ==================== -->
 
 ## Project Showcase
 
@@ -181,116 +241,6 @@ I enjoy combining creative design with logical problem-solving to build practica
 </tr>
 </tbody>
 </table>
-
-<!-- ==================== 05 | TECHNICAL SKILLS & TOOLS ==================== -->
-
-## Technical Skills & Tools
-
-Technologies I have worked with or am actively learning through academic and personal projects.
-
-<div align="center">
-
-<table align="center">
-  <thead>
-    <tr>
-      <th align="left">Category</th>
-      <th align="left">Technologies &amp; Tools</th>
-    </tr>
-  </thead>
-  <tbody>
-    <!-- Programming Languages -->
-    <tr>
-      <td align="left">
-        <strong>Programming Languages</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=c,python&amp;theme=dark" alt="C · Python" height="40" />
-        <br/>
-        <sub>C · Python</sub>
-      </td>
-    </tr>
-    <!-- Frontend Development -->
-    <tr>
-      <td align="left">
-        <strong>Frontend Development</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind&amp;theme=dark" alt="HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS" height="40" />
-        <br/>
-        <sub>HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS</sub>
-      </td>
-    </tr>
-    <!-- Mobile Development -->
-    <tr>
-      <td align="left">
-        <strong>Mobile Development</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&amp;theme=dark" alt="Flutter · Dart · Android Studio" height="40" />
-        <br/>
-        <sub>Flutter · Dart · Android Studio</sub>
-      </td>
-    </tr>
-    <!-- Game Development -->
-    <tr>
-      <td align="left">
-        <strong>Game Development</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=unity,godot&amp;theme=dark" alt="Unity · Godot" height="40" />
-        <br/>
-        <sub>Unity · Godot</sub>
-      </td>
-    </tr>
-    <!-- Design & 3D Modeling -->
-    <tr>
-      <td align="left">
-        <strong>Design & 3D Modeling</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=blender&amp;theme=dark" alt="Blender · Canva" height="40" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva" height="40" />
-        <br/>
-        <sub>Blender · Canva</sub>
-      </td>
-    </tr>
-    <!-- Development Tools -->
-    <tr>
-      <td align="left">
-        <strong>Development Tools</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode&amp;theme=dark" alt="Git · GitHub · Docker · Vim · VS Code" height="40" />
-        <br/>
-        <sub>Git · GitHub · Docker · Vim · VS Code</sub>
-      </td>
-    </tr>
-    <!-- Operating Systems -->
-    <tr>
-      <td align="left">
-        <strong>Operating Systems</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=linux,windows&amp;theme=dark" alt="Linux · Windows" height="40" />
-        <br/>
-        <sub>Linux · Windows</sub>
-      </td>
-    </tr>
-    <!-- Embedded Systems -->
-    <tr>
-      <td align="left">
-        <strong>Embedded Systems</strong>
-      </td>
-      <td align="left">
-        <img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino · Cirkit Designer" height="40" /> &nbsp; <img src="https://img.shields.io/badge/Cirkit%20Designer-333333?style=flat-square" alt="Cirkit Designer" />
-        <br/>
-        <sub>Arduino · Cirkit Designer</sub>
-      </td>
-    </tr>
-
-  </tbody>
-</table>
-
-</div>
 
 <!-- ==================== 06 | CURRENT LEARNING FOCUS ==================== -->
 
