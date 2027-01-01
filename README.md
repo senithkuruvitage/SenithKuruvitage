@@ -287,8 +287,8 @@ Technologies I have worked with or am actively learning through academic and per
 <tr>
 <td width="50%" valign="top" align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stats/overview-dark.svg" />
-    <img width="100%" src="stats/overview-light.svg" alt="GitHub summary statistics" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=senithkuruvitage&amp;show_icons=true&amp;title_color=67E8F9&amp;text_color=E6EDF7&amp;icon_color=A78BFA&amp;bg_color=161B2B&amp;border_color=36435C&amp;card_width=480" />
+    <img width="100%" src="https://github-readme-stats-fast.vercel.app/api?username=senithkuruvitage&amp;show_icons=true&amp;title_color=087E99&amp;text_color=17233D&amp;icon_color=6D28D9&amp;bg_color=F5F8FF&amp;border_color=CBD5E1&amp;card_width=480" alt="GitHub summary statistics" />
   </picture>
 <br/>
 <picture>
@@ -298,11 +298,11 @@ Technologies I have worked with or am actively learning through academic and per
 </td>
 <td width="50%" valign="top" align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="stats/languages-dark.svg" />
-    <img width="100%" src="stats/languages-light.svg" alt="Programming language distribution by code bytes" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;layout=donut&amp;langs_count=12&amp;exclude_repo=advanced-naval-battle-simulator,harimaga-ai,SenithKuruvitage&amp;card_width=480&amp;title_color=67E8F9&amp;text_color=E6EDF7&amp;bg_color=161B2B&amp;border_color=36435C" />
+    <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;layout=donut&amp;langs_count=12&amp;exclude_repo=advanced-naval-battle-simulator,harimaga-ai,SenithKuruvitage&amp;card_width=480&amp;title_color=087E99&amp;text_color=17233D&amp;bg_color=F5F8FF&amp;border_color=CBD5E1" alt="Programming language distribution by code bytes" />
   </picture>
 </td>
 </tr>
 </table>
 
-<sub>Summary statistics use GitHub API data. Language percentages measure detected code bytes in original public repositories, not proficiency.</sub>
+<sub>Cards are dynamically generated from GitHub data by <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">GitHub Readme Stats Fast</a> and <a href="https://github.com/DenverCoder1/github-readme-streak-stats">GitHub Readme Streak Stats</a>; external services and GitHub may cache responses. The rank is an unofficial activity indicator. Language percentages reflect code bytes in selected public, non-forked repositories (top 12; excludes the profile and currently archived projects), not proficiency.</sub>
