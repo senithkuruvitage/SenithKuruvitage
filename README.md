@@ -140,6 +140,26 @@ I enjoy combining creative design with logical problem-solving to build practica
 </tbody>
 </table>
 
+<!-- Hardware & Robotics · Project image gallery -->
+<table width="100%">
+  <tr>
+    <td width="20%" align="center" valign="top">
+      <img src="assets/hardware/automatic-titration-system.webp" alt="Automatic Titration System" height="105" />
+      <br/>
+      <sub><strong>Automatic Titration System</strong></sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <img src="assets/hardware/hydro-shield.webp" alt="Hydro Shield" height="105" />
+      <br/>
+      <sub><strong>Hydro Shield</strong></sub>
+    </td>
+    <!-- Reserved slots for future hardware projects -->
+    <td width="20%">&nbsp;</td>
+    <td width="20%">&nbsp;</td>
+    <td width="20%">&nbsp;</td>
+  </tr>
+</table>
+
 ### 05 · Engineering & Simulation
 
 <table width="100%">
