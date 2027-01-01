@@ -68,9 +68,9 @@ Technologies I have worked with or am actively learning through academic and per
         <br/>
         <sub>HTML · CSS · JavaScript · TypeScript · React · Vite · Tailwind CSS</sub></td>
       <td width="18%" valign="middle"><strong>Development Tools</strong></td>
-      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=git,github,docker,vim,vscode&amp;theme=dark" alt="Git · GitHub · Docker · Vim · VS Code" height="28" />
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=git,github,vim,vscode&amp;theme=dark" alt="Git · GitHub · Vim · VS Code" height="28" />
         <br/>
-        <sub>Git · GitHub · Docker · Vim · VS Code</sub></td>
+        <sub>Git · GitHub · Vim · VS Code</sub></td>
     </tr>
     <tr>
       <td width="18%" valign="middle"><strong>Mobile Development</strong></td>
@@ -88,9 +88,9 @@ Technologies I have worked with or am actively learning through academic and per
         <br/>
         <sub>Unity · Godot</sub></td>
       <td width="18%" valign="middle"><strong>Embedded Systems</strong></td>
-      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino · Cirkit Designer" height="28" /> &nbsp; <img src="https://img.shields.io/badge/Cirkit%20Designer-333333?style=flat-square" alt="Cirkit Designer" />
+      <td width="32%" valign="middle"><img src="https://skillicons.dev/icons?i=arduino&amp;theme=dark" alt="Arduino" height="28" />
         <br/>
-        <sub>Arduino · Cirkit Designer</sub></td>
+        <sub>Arduino</sub></td>
     </tr>
   </tbody>
 </table>
