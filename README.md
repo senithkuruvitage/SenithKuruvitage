@@ -298,8 +298,8 @@ Technologies I have worked with or am actively learning through academic and per
 </td>
 <td width="50%" valign="top" align="center">
 <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;theme=dark&amp;bg_color=161B2B&amp;title_color=67E8F9&amp;text_color=E6EDF7&amp;border_color=36435C&amp;layout=donut&amp;langs_count=12&amp;card_width=480&amp;exclude_repo=advanced-naval-battle-simulator%2Charimaga-ai%2CSenithKuruvitage" />
-    <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;theme=default&amp;bg_color=F5F8FF&amp;title_color=087E99&amp;text_color=17233D&amp;border_color=CBD5E1&amp;layout=donut&amp;langs_count=12&amp;card_width=480&amp;exclude_repo=advanced-naval-battle-simulator%2Charimaga-ai%2CSenithKuruvitage" alt="Programming language distribution by code bytes" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;theme=dark&amp;bg_color=161B2B&amp;title_color=67E8F9&amp;text_color=E6EDF7&amp;border_color=36435C&amp;layout=donut-vertical&amp;langs_count=12&amp;card_width=340&amp;disable_animations=true&amp;exclude_repo=advanced-naval-battle-simulator%2Charimaga-ai%2CSenithKuruvitage" />
+    <img width="100%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=senithkuruvitage&amp;theme=default&amp;bg_color=F5F8FF&amp;title_color=087E99&amp;text_color=17233D&amp;border_color=CBD5E1&amp;layout=donut-vertical&amp;langs_count=12&amp;card_width=340&amp;disable_animations=true&amp;exclude_repo=advanced-naval-battle-simulator%2Charimaga-ai%2CSenithKuruvitage" alt="Programming language distribution by code bytes" />
   </picture>
 </td>
 </tr>
